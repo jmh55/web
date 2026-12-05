@@ -30,15 +30,15 @@ export const profiles = {
   },
   x: {
     label: 'X',
-    href: 'https://x.com/jmhintc',
-    display: 'x.com/jmhintc',
+    href: 'https://x.com/samEagle_76',
+    display: '@samEagle_76',
   },
 } as const;
 
 export const hero = {
   lede: 'Semiconductor engineering professional with nearly three decades of experience in technology development, process integration, advanced packaging, and engineering leadership.',
   support:
-    'My career spans transistor development and contributions to advanced packaging technologies, including EMIB and Foveros. Today, I help enable next-generation semiconductor products at Intel Foundry while exploring how artificial intelligence, data analytics, and automation can transform engineering and manufacturing.',
+    'My career spans transistor development and contributions to EMIB/EMIB-T, Foveros, HBI and other advanced packaging technologies. Today, I help enable next-generation semiconductor products at Intel Foundry while exploring how artificial intelligence, data analytics, and automation can transform engineering and manufacturing.',
 };
 
 export const about = {
@@ -74,10 +74,10 @@ export const experience = {
       org: 'Intel Foundry',
       title: 'Senior Integration Engineer',
       focus: 'Foundry Enablement for Advanced Packaging',
-      summary: "Enable next-generation semiconductor products for leading technology companies and fabless semiconductor designers, supporting advanced packaging solutions for artificial intelligence, high-performance computing, and data-center applications. My work focuses on bridging customer silicon designs with Intel Foundry's advanced packaging manufacturing capabilities, including EMIB, EMIB-T, and Foveros technologies.",
+      summary: "Enable next-generation semiconductor products for leading technology companies and fabless semiconductor designers, supporting advanced packaging solutions for artificial intelligence, high-performance computing, and data-center applications. My work focuses on bridging customer silicon designs with Intel Foundry's advanced packaging manufacturing capabilities, including EMIB/EMIB-T, Foveros, HBI and other advanced packaging technologies.",
       points: [
         'Customer enablement: Translate customer design specifications and packaging requirements into manufacturing solutions.',
-        'Design integration: Coordinate design intake, GDS layout review, photomask development, and tape-out activities.',
+        'Design integration: Coordinate customer design intake, review GDSII layouts from diverse semiconductor foundry ecosystems, translate design conventions into Intel-compatible manufacturing layouts, and support photomask development and tape-out.',
         'Technology development: Develop and optimize process flows for advanced packaging and copper-pillar interconnect architectures.',
         'Product qualification: Partner with New Product Introduction (NPI) and cross-functional engineering teams to enable test vehicles, product qualification, reliability, and manufacturing readiness.',
         'Manufacturing excellence: Leverage statistical process control, data analytics, structured problem-solving, and continuous improvement methodologies to support manufacturing performance.',
@@ -102,7 +102,7 @@ export const experience = {
       org: 'Portland Technology Development',
       title: 'Process Integration & Technology Development Engineer',
       focus: 'Semiconductor Research & Development',
-      summary: "Built an extensive technical foundation spanning front-end transistor process development and advanced semiconductor packaging. Progressed into copper-pillar interconnect technology development, contributing to Intel's heterogeneous integration and advanced packaging technologies, including EMIB, Foveros, and Foveros-S.",
+      summary: "Built an extensive technical foundation spanning front-end transistor process development and advanced semiconductor packaging. Progressed into copper-pillar interconnect technology development, contributing to Intel's heterogeneous integration capabilities, including EMIB/EMIB-T, Foveros, HBI and other advanced packaging technologies.",
       points: [
         'Semiconductor process development and integration.',
         'Advanced packaging architecture and interconnect development.',
@@ -120,7 +120,20 @@ export const wins =
 export const reading = {
   heading: 'Industry Insights & Technology Resources',
   note: 'The following publicly available resources provide additional context on advanced packaging technologies, industry adoption, and the evolving semiconductor foundry ecosystem.',
+  featured: {
+    href: 'https://www.intel.com/content/www/us/en/foundry/packaging.html',
+    label: "Explore Intel Foundry's Advanced Packaging Technology Portfolio",
+    description: 'Explore EMIB/EMIB-T, Foveros, hybrid bonding (HBI), and other advanced packaging technologies.',
+  },
   links: [
+    {
+      href: 'https://www.reuters.com/business/autos-transportation/intel-join-musks-terafab-mega-ai-chip-project-2026-04-07/',
+      label: 'Intel Joins Terafab AI Chip Project — Reuters, April 2026',
+    },
+    {
+      href: 'https://new.spacex.com/updates',
+      label: 'Breaking Ground on Terafab in Texas — SpaceX, August 2026',
+    },
     {
       href: 'https://www.intel.com/content/www/us/en/newsroom/news/corporate/microsoft-azure-infrastructure-collaboration.html',
       label: 'EMIB Packaging for Cloud Infrastructure — Intel Newsroom, November 2026',
@@ -132,10 +145,6 @@ export const reading = {
     {
       href: 'https://www.tomshardware.com/tech-industry/semiconductors/intels-emib-t-heads-for-fab-rollout-this-year',
       label: 'EMIB-T: Advancing Toward Production — Tom’s Hardware, April 2026',
-    },
-    {
-      href: 'https://www.intel.com/content/www/us/en/foundry/packaging.html',
-      label: 'Advanced Packaging Technology Portfolio — Intel Foundry: EMIB, EMIB-T and Foveros',
     },
     {
       href: 'https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-foundry-gathers-customers-partners-outlines-priorities.html',
@@ -157,11 +166,12 @@ export const skillGroups = [
     items: [
       'Semiconductor process integration',
       'Advanced packaging and heterogeneous integration',
-      'EMIB, EMIB-T, Foveros and Foveros-S',
+      'EMIB/EMIB-T, Foveros, HBI and other advanced packaging technologies',
       'Copper-pillar interconnect technology',
       'ASIC and HBM integration',
       'Process and technology development',
       'Photomask design and GDSII layout',
+      'Cross-foundry GDSII design intake and layout adaptation',
     ],
   },
   {
@@ -192,6 +202,7 @@ export const skillGroups = [
     title: 'Artificial Intelligence & Digital Innovation',
     items: [
       'Applied generative AI and AI agents',
+      'Hands-on comparative evaluation of OpenAI ChatGPT, Anthropic Claude and xAI Grok',
       'AI-assisted engineering workflows',
       'Digital twins and process modeling',
       'Engineering automation',
@@ -209,6 +220,8 @@ export const interests = {
     "My personal philosophy is grounded in three principles: American exceptionalism, entrepreneurship, and innovation. I believe America's founding ideals of individual liberty, equality under the law, personal responsibility, and freedom of enterprise provide an extraordinary foundation for human achievement and technological progress.",
     "Inspired by Walt Disney's optimistic vision of tomorrow, I believe the future is something we create, not simply something we inherit. Through imagination, ingenuity, and the courage to pursue new ideas, we can build a better tomorrow for generations to come.",
     "Beyond semiconductor manufacturing, my interests include applied AI, software development, connected devices (IoT), electronics, data-center infrastructure, and the application of technology to healthcare and education. I enjoy building practical software tools and exploring how emerging technologies can create meaningful value across industries.",
+    "I actively use and evaluate OpenAI’s ChatGPT, Anthropic’s Claude, and xAI’s Grok, comparing their capabilities for reasoning, software development, research, and engineering productivity. I use public information, synthetic data, and non-proprietary examples in my independent explorations.",
+    "I am particularly inspired by Elon Musk’s Terafab vision and its ambition to expand American semiconductor manufacturing. I follow the publicly announced collaboration involving Intel, Tesla, and SpaceX with great interest and am excited about its potential for future innovation.",
     "I also believe strongly in the importance of education, community involvement, and developing the next generation of innovators. My experience serving on a charter school board reflects that commitment.",
     "I welcome opportunities to collaborate with forward-thinking individuals and organizations that share a passion for technology, entrepreneurship, and innovation.",
   ],

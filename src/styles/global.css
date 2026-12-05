@@ -611,6 +611,33 @@ html[data-theme='light'] .icon-sun {
   margin-top: 1.25rem;
 }
 
+/* Featured industry resource */
+.featured-resource {
+  max-width: 52rem;
+  margin: 1.3rem 0 1.5rem;
+  padding: 1.1rem 1.3rem;
+  background: var(--elev);
+  border: 1px solid var(--line);
+  border-inline-start: 4px solid var(--accent);
+}
+.featured-resource-label {
+  margin: 0 0 0.35rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.featured-resource-title {
+  margin: 0 0 0.45rem;
+  font-size: 1.25rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+.featured-resource > p:last-child {
+  margin: 0;
+}
+
 .reading-list {
   margin: 0.6rem 0 0;
   padding: 0;
