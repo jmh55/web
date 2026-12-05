@@ -1,7 +1,6 @@
 /**
- * Public copy for the site.
- * Facts come from the old site and from Jason's review of the rebuild.
- * Do not add employers, dates, credentials, or metrics without confirmation.
+ * Public copy. Facts are from Jason's review of this site.
+ * No customer names, no external foundry names, no patent detail.
  * Open items: ../../TODO.md and ../../COPY-REVIEW.md
  */
 
@@ -11,12 +10,12 @@ export const person = {
   roleFocus: 'Foundry Enablement for Advanced Packaging',
   /** Single line for titles, meta tags, and structured data. The en dash is styling. */
   role: 'Senior Integration Engineer – Foundry Enablement for Advanced Packaging',
-  employer: 'Intel Corporation',
+  employer: 'Intel Foundry',
   email: 'jason.m.holland@gmail.com',
   pageTitle:
     'Jason Holland · Senior Integration Engineer – Foundry Enablement for Advanced Packaging',
   description:
-    'Senior Integration Engineer at Intel. Foundry enablement for advanced packaging, fab data in Python, and GDS layout scripting.',
+    'Senior Integration Engineer at Intel Foundry. Thirty years in process integration, from transistors to copper-pillar bumping, EMIB, and Foveros.',
 };
 
 export const profiles = {
@@ -38,47 +37,138 @@ export const profiles = {
 } as const;
 
 export const hero = {
-  lede: 'I work on foundry enablement for advanced packaging at Intel. That includes wafer bumping and die-to-package bumping.',
+  lede: 'Thirty years at Intel in process integration, from front-end transistors to copper-pillar bumping for advanced packaging.',
   support:
-    'Day to day I work on fab data and layout: Python automation, SQL pulls, dashboards, and GDS scripting in gdsfactory and KLayout. I use coding agents on that work, and I am starting to write about what I can share in public.',
+    'I helped develop EMIB, Foveros, and Foveros-S, and I now work on EMIB-T. I returned in 2025 to help customers bring designs into Intel Foundry packaging.',
 };
 
 export const about = {
   heading: 'About',
   paragraphs: [
-    'I work in semiconductor process integration. This page covers only what I can say in public: the packaging work, the data, and the layouts.',
-    'I also do project management, supply chain work, and coaching for engineering teams. This is my personal site, not an Intel publication. It does not describe internal programs, data, or process detail.',
+    'About the first decade was front-end transistor process development. For about the next two decades I worked in Portland Technology Development on copper-pillar first-level interconnect, the bumps that attach a die to the package.',
+    'From 2020 to 2024 I led the Integration/Yield team. I returned to Intel in 2025 to work on Intel Foundry customer enablement.',
+    'That work produced extensive internal IP, held as trade secrets. This is my personal site, not an Intel publication, and it does not describe that IP or any internal program.',
   ],
   facts: [
-    { term: 'Employer', detail: 'Intel Corporation' },
-    { term: 'Role', detail: person.role },
-    { term: 'Focus', detail: 'Wafer and die-to-package bumping' },
+    { term: 'Employer', detail: 'Intel Foundry' },
+    { term: 'At Intel', detail: '30 years' },
+    { term: 'Role', detail: 'Senior Integration Engineer – Foundry Enablement for Advanced Packaging' },
     { term: 'Public code', detail: 'github.com/jmh55' },
   ],
 };
 
+export type Role = {
+  when: string;
+  org: string;
+  title: string;
+  focus?: string;
+  summary: string;
+  points?: string[];
+};
+
+export const experience = {
+  heading: 'Experience',
+  roles: [
+    {
+      when: '2025–present',
+      org: 'Intel Foundry',
+      title: 'Senior Integration Engineer',
+      focus: 'Foundry Enablement for Advanced Packaging',
+      summary:
+        'I work with two principal engineers on new packaging projects for leading cloud and AI companies, and for fabless designers building custom AI and data-center silicon. Most of the packages are EMIB or EMIB-T. Some are Foveros. The work starts once a customer has chosen Intel packaging.',
+      points: [
+        'The wafers often come from another foundry. I collect the design collateral: reticle field layouts, die maps, and the design GDS for bumping.',
+        'I work with the mask and frames team through tape-in and tape-out, until the masks are on site.',
+        'I build the process flow.',
+        'With NPI, I run test vehicles and qualification for large ASICs with many HBM stacks, to show the design can be built. Reliability data is next, then high-volume manufacturing.',
+        'I review lot data, SPC trends, and certificates of compliance, and I work on process improvements.',
+        'When a lot goes wrong, the team does 8D and CAPA root-cause work.',
+      ],
+    },
+    {
+      when: '2020–2024',
+      org: 'Intel',
+      title: 'Group leader, Integration/Yield',
+      summary: 'I led the Integration/Yield team.',
+    },
+    {
+      when: 'Earlier at Intel',
+      org: 'Portland Technology Development',
+      title: 'Bumping process development',
+      summary:
+        'About two decades on copper-pillar bumping for advanced packaging, after the first decade on transistors. In that work I helped develop EMIB, Foveros, and Foveros-S, the 2.5D version.',
+    },
+  ] satisfies Role[],
+};
+
+export const wins =
+  'I contribute to the packaging work behind Intel Foundry’s publicly announced advanced-packaging design wins for AI and data-center customers.';
+
+export const reading = {
+  heading: 'Further reading',
+  note: 'Intel’s own pages on these packages. They are not my papers.',
+  links: [
+    {
+      href: 'https://www.intel.com/content/www/us/en/foundry/packaging.html',
+      label: 'Intel Foundry packaging portfolio, including EMIB-T and Foveros-S',
+    },
+    {
+      href: 'https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-foundry-gathers-customers-partners-outlines-priorities.html',
+      label: 'Intel Foundry Direct Connect, April 2025, where EMIB-T was announced',
+    },
+    {
+      href: 'https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/intels-us-advanced-packaging-enables-next-generation-ai-semiconductors.html',
+      label: 'Intel on EMIB, EMIB-T, and Foveros for large AI packages',
+    },
+  ],
+};
+
+export const skillIntro =
+  'On the job I use AI in four places: a fab digital twin, SQL analysis, quality and process monitoring, and GDS scripting for photomasks.';
+
 export const skillGroups = [
   {
-    title: 'Process integration',
-    items: ['Wafer bumping', 'Die-to-package bumping', 'Advanced packaging projects'],
+    title: 'Packages',
+    items: [
+      'Copper-pillar first-level interconnect',
+      'EMIB and EMIB-T',
+      'Foveros and Foveros-S',
+      'Large ASICs with many HBM stacks',
+    ],
   },
   {
-    title: 'Data and automation',
-    items: ['Fab data analysis', 'Python automation', 'SQL data pulls', 'Dashboards'],
+    title: 'From intake to the line',
+    items: [
+      'Design collateral and bumping GDS',
+      'Tape-in and tape-out',
+      'Process flows',
+      'Test vehicles, NPI, and qualification',
+      'Reliability and high-volume manufacturing',
+    ],
   },
   {
-    title: 'Layout',
-    items: ['GDS', 'gdsfactory', 'KLayout'],
+    title: 'Data and quality',
+    items: [
+      'Lot-level data review',
+      'SPC trends',
+      'SQL pulls and analysis',
+      'Certificates of compliance',
+      '8D and CAPA',
+    ],
   },
   {
-    title: 'AI tools',
-    items: ['Coding agents', 'AI on engineering tasks'],
-  },
-  {
-    title: 'Project work',
-    items: ['Project management', 'Supply chain', 'Coaching engineering teams'],
+    title: 'AI and layout',
+    items: [
+      'Fab digital twin',
+      'Quality and process monitoring',
+      'Photomask GDS scripting',
+      'Python, gdsfactory, and KLayout',
+    ],
   },
 ];
+
+export const projectsIntro =
+  'Side projects. These are not Intel tools, and they do not use Intel data.';
 
 export type Project = {
   name: string;
@@ -88,16 +178,13 @@ export type Project = {
   href?: string;
 };
 
-export const projectsIntro =
-  'Side projects with public repositories, plus one that is only planned. These are not Intel tools.';
-
 export const projects: Project[] = [
   {
     name: 'Text to GDS',
     status: 'Planned',
     summary:
-      'Planned: generate a GDS layout from a text description with AI, using gdsfactory and KLayout.',
-    stack: 'gdsfactory, KLayout',
+      'A public project I have not published yet: generate a GDS layout from a text description, using the same kind of scripting I do for photomasks. Python, gdsfactory, and KLayout. No Intel data.',
+    stack: 'Python, gdsfactory, KLayout',
   },
   {
     name: 'Vibe-Web',
@@ -118,8 +205,7 @@ export const projects: Project[] = [
   {
     name: 'PowerShell',
     status: 'Public repo',
-    summary:
-      'btop.ps1, a Windows console view of CPU, memory, disk, network, and top processes.',
+    summary: 'btop.ps1, a Windows console view of CPU, memory, disk, network, and top processes.',
     stack: 'PowerShell',
     href: 'https://github.com/jmh55/PowerShell',
   },
@@ -133,18 +219,18 @@ export const projects: Project[] = [
   },
 ];
 
-export const experience = {
-  heading: 'Experience',
-  org: 'Intel Corporation',
-  when: 'Current role',
-  summary:
-    'Wafer bumping and die-to-package bumping, and the data and layout work that goes with them: Python, SQL, dashboards, gdsfactory, and KLayout. The role also includes project management, supply chain, and coaching engineering teams.',
+export const interests = {
+  heading: 'Outside the fab',
+  paragraphs: [
+    'I am interested in using data and AI in other industries: AI-scale compute, fab build-outs, and healthcare technology for patient care. I tinker with IoT and electronics. I served several years on a charter school board.',
+    'I want to learn the rest of the packaging flow, not only bump: sort and test, die prep, wafer-level assembly, and packaging. I am open to consulting in AI-scale manufacturing, education, and healthcare technology.',
+  ],
 };
 
 export const writing = {
   heading: 'Writing',
   paragraphs: [
-    'I am going to write here and on LinkedIn about work I can discuss in public: Python and SQL automation, GDS scripting, and using AI on engineering tasks.',
+    'I am going to write here, and on LinkedIn, about work I can discuss in public: data pulls, GDS scripting, and using AI on engineering tasks.',
     'Nothing is published yet. The post on the blog is a draft.',
   ],
 };
@@ -158,7 +244,7 @@ export const blog = {
   description:
     'Notes by Jason Holland on fab data, GDS scripting, and using AI in engineering work.',
   intro:
-    'Notes on work I can discuss in public: Python and SQL automation, GDS scripting, and using AI on engineering tasks. Drafts are not published articles. Subscribe with the',
+    'Notes on work I can discuss in public: data pulls, GDS scripting, and using AI on engineering tasks. Drafts are not published articles. Subscribe with the',
 };
 
 export const feedDescription =

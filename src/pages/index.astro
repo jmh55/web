@@ -8,11 +8,15 @@ import {
   contact,
   experience,
   hero,
+  interests,
   person,
   profiles,
   projects,
   projectsIntro,
+  reading,
   skillGroups,
+  skillIntro,
+  wins,
   writing,
 } from '../data/site';
 
@@ -100,9 +104,52 @@ const jsonLd = {
     </div>
   </section>
 
+  <section id="experience" class="section">
+    <div class="wrap">
+      <h2>{experience.heading}</h2>
+      <div class="experience-list">
+        {
+          experience.roles.map((role) => (
+            <article class="experience-card">
+              <p class="meta">{role.when}</p>
+              <h3>{role.org}</h3>
+              <p class="role-line">
+                <span class="role-title">{role.title}</span>
+                {role.focus && <span class="role-focus">{role.focus}</span>}
+              </p>
+              <p>{role.summary}</p>
+              {role.points && (
+                <ul>
+                  {role.points.map((point) => (
+                    <li>{point}</li>
+                  ))}
+                </ul>
+              )}
+            </article>
+          ))
+        }
+      </div>
+      <p class="prose-block follow">
+        {wins}
+      </p>
+      <h3 class="subhead">{reading.heading}</h3>
+      <p class="prose-block">{reading.note}</p>
+      <ul class="reading-list">
+        {
+          reading.links.map((link) => (
+            <li>
+              <ExternalLink href={link.href}>{link.label}</ExternalLink>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
   <section id="skills" class="section">
     <div class="wrap">
       <h2>Skills</h2>
+      <p class="prose-block">{skillIntro}</p>
       <div class="skill-grid">
         {
           skillGroups.map((group) => (
@@ -150,25 +197,18 @@ const jsonLd = {
     </div>
   </section>
 
-  <section id="experience" class="section">
-    <div class="wrap split">
-      <div>
-        <h2>{experience.heading}</h2>
-        <article class="experience-card">
-          <p class="meta">{experience.when}</p>
-          <h3>{experience.org}</h3>
-          <p class="role-line">
-            <span class="role-title">{person.roleTitle}</span>
-            <span class="role-focus">{person.roleFocus}</span>
-          </p>
-          <p>{experience.summary}</p>
-        </article>
-      </div>
-      <div class="prose-block">
-        <h2>{writing.heading}</h2>
-        {writing.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
-        <p><a class="button" href={`${base}blog/`}>Open the blog</a></p>
-      </div>
+  <section id="interests" class="section">
+    <div class="wrap prose-block">
+      <h2>{interests.heading}</h2>
+      {interests.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+  </section>
+
+  <section id="writing" class="section">
+    <div class="wrap prose-block">
+      <h2>{writing.heading}</h2>
+      {writing.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+      <p><a class="button" href={`${base}blog/`}>Open the blog</a></p>
     </div>
   </section>
 

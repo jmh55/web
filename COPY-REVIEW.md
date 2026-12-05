@@ -1,253 +1,95 @@
 # Copy review
 
-Edited after Jason set the title on PR #1. The words of the title are unchanged. A line break is used where the title is the visual heading. An en dash is used where it has to be one line (page title, meta tags, the facts list, JSON-LD). "Yield Engineer" is removed.
+Second pass, after Jason answered the questions. The page is rewritten from those facts. The title words are unchanged. The employer line is now Intel Foundry. "Yield Engineer" stays off the title. The 2020–2024 team name, Integration/Yield, is kept because that is what the team was called.
 
-Labels that were already plain were left as they were: navigation, LinkedIn / GitHub / Email, "About", "Skills", "Experience", "Contact", "Current role", "Public repo", "Planned", "View repository", "No public repository yet.", "No published posts yet.", "Open the blog", and "Email or LinkedIn. I read both."
+Nothing below names a customer, an outside foundry, a family member, or a patent. The gap before the 2025 return is not called a retirement.
 
-## Title
+## Hero
 
-Before: `Senior Integration / Yield Engineer`
+Before: `I work on foundry enablement for advanced packaging at Intel. That includes wafer bumping and die-to-package bumping.`
 
-After: `Senior Integration Engineer` / `Foundry Enablement for Advanced Packaging`
+After: `Thirty years at Intel in process integration, from front-end transistors to copper-pillar bumping for advanced packaging.`
 
-Reason: Jason's title. Split onto two lines in the hero and on the experience card so the second half is not a run-on. Same words, en dash, in the document title, meta description's role clause, Open Graph title, image alt, image, and the facts list.
+Reason: The old line restated the title. The new line is the career in one sentence, using his decade split without inventing a start year.
 
-Before: `Senior integration and yield engineer at Intel. Advanced packaging, fab-data automation in Python, and GDS layout scripting.`
+Before: `Day to day I work on fab data and layout: Python automation, SQL pulls, dashboards, and GDS scripting in gdsfactory and KLayout. I use coding agents on that work, and I am starting to write about what I can share in public.`
 
-After: `Senior Integration Engineer at Intel. Foundry enablement for advanced packaging, fab data in Python, and GDS layout scripting.`
+After: `I helped develop EMIB, Foveros, and Foveros-S, and I now work on EMIB-T. I returned in 2025 to help customers bring designs into Intel Foundry packaging.`
 
-Reason: Meta description has to match the new title and drop "yield."
-
-Before: Open Graph image alt `Jason Holland, senior integration and yield engineer at Intel`
-
-After: `Jason Holland, Senior Integration Engineer – Foundry Enablement for Advanced Packaging, Intel Corporation`
-
-Reason: Same title, one line, because alt text cannot break.
-
-Before: Open Graph card subtitle `Senior Integration / Yield Engineer` / `Intel Corporation`
-
-After: `Senior Integration Engineer` / `Foundry Enablement for Advanced Packaging`, with `Intel Corporation` as the small label above the name.
-
-Reason: The card is an image, so the title had to be redrawn. "Yield" is gone.
-
-## Landing
-
-Before: kicker `Semiconductor advanced packaging`
-
-After: removed
-
-Reason: It repeated the new title and did not add a fact.
-
-Before: `I work on advanced packaging at Intel: wafer bumping, die-to-package bumping, and bringing that process technology to market.`
-
-After: `I work on foundry enablement for advanced packaging at Intel. That includes wafer bumping and die-to-package bumping.`
-
-Reason: "Bringing that process technology to market" was a slogan. The new sentence uses the title and the two packaging facts we actually have.
-
-Before: `Day to day that means fab-data analysis. Python automation, SQL pulls, and dashboards, plus GDS layout scripting with gdsfactory and KLayout. I use agentic coding and AI-assisted workflows in the work, and I am starting to write about the parts of it I can share.`
-
-After: `Day to day I work on fab data and layout: Python automation, SQL pulls, dashboards, and GDS scripting in gdsfactory and KLayout. I use coding agents on that work, and I am starting to write about what I can share in public.`
-
-Reason: The old second sentence was a fragment, and "agentic coding and AI-assisted workflows" was the buzziest line on the page. "Coding agents" is the same fact in plain words.
-
-Before: portrait caption `Advanced packaging, Intel`
-
-After: `Intel Corporation`
-
-Reason: The title next to the photo already says advanced packaging. The caption only needed the employer.
+Reason: The packages and the return are the facts a hiring team needs first. The tools moved to Skills so the hero is not a list.
 
 ## About
 
-Before: `I am a semiconductor professional. I like building things that make a difference, and I like a complex problem that ends in a clean solution. The job is getting a new technology to market.`
+Before: three short paragraphs that said he works in process integration, listed project management, supply chain, and coaching, and said the site is not an Intel publication.
 
-After: `I work in semiconductor process integration. This page covers only what I can say in public: the packaging work, the data, and the layouts.`
+After: the first decade on transistors, then about two decades in Portland Technology Development on copper-pillar first-level interconnect. From 2020 to 2024 he led the Integration/Yield team. He returned to Intel in 2025 to work on Intel Foundry customer enablement. The development produced extensive internal IP, held as trade secrets, and this page does not describe it.
 
-Reason: "Make a difference," "clean solution," and "new technology to market" were leftover slogan lines. They did not name the work.
+Reason: He supplied the timeline and asked for the return to be said that way. Supply chain, coaching, and "bringing technology to market" were old draft-page lines he did not repeat, so they came off. The IP sentence is the only patent-related line, and it has no invention in it.
 
-Before: `Project management, supply chain, and coaching engineering teams sit next to the technical work. This site is mine. It is not an Intel publication, and it does not describe internal programs, data, or process detail.`
-
-After: `I also do project management, supply chain work, and coaching for engineering teams. This is my personal site, not an Intel publication. It does not describe internal programs, data, or process detail.`
-
-Reason: "Sit next to" was vague. The three activities are still only what the old draft page listed.
-
-Before: facts focus `Advanced packaging process integration`
-
-After: `Wafer and die-to-package bumping`
-
-Reason: The role line already says advanced packaging. The bumping work was the more specific fact, and it was buried in a paragraph.
-
-## Skills
-
-Before: group `Process integration` included `Bringing new technology to market`
-
-After: that item is gone. The group is wafer bumping, die-to-package bumping, and advanced packaging projects.
-
-Reason: It was a tagline, not a skill. Putting it back needs a plainer sentence from Jason if he still wants it.
-
-Before: group `AI-assisted engineering` with `Agentic coding` and `AI-assisted workflows`
-
-After: group `AI tools` with `Coding agents` and `AI on engineering tasks`
-
-Reason: The old labels sounded like product copy. The underlying fact is unchanged: he uses coding agents and AI on engineering work.
-
-Unchanged skill lines: fab data analysis, Python automation, SQL data pulls, dashboards, GDS, gdsfactory, KLayout, project management, supply chain, coaching engineering teams.
-
-## Projects
-
-Before: `Public repositories, plus one project that is planned and not public yet. None of these are internal Intel tools.`
-
-After: `Side projects with public repositories, plus one that is only planned. These are not Intel tools.`
-
-Reason: Shorter, and "internal Intel tools" was more defensive than it needed to be.
-
-Before: `A planned public project: turn a text description into GDS layout with AI, using gdsfactory and KLayout.` Stack: `AI, gdsfactory, KLayout`
-
-After: `Planned: generate a GDS layout from a text description with AI, using gdsfactory and KLayout.` Stack: `gdsfactory, KLayout`
-
-Reason: "Turn a text description into GDS layout" was slightly off grammatically. "AI" stayed in the sentence and came off the stack line, where it looked like a tool name.
-
-Before: `Vibe-coded single-page apps. The repo has three so far: CoinHunter, a quarter-error search; a world clock; and a CSV-to-ICS calendar generator.`
-
-After: `Three single-page apps: CoinHunter (a quarter-error search), a world clock, and a tool that turns a CSV into an ICS calendar.`
-
-Reason: "Vibe-coded" is insider shorthand. The three apps are the fact. "Quarter-error search" is still only the public page title; see the questions below.
-
-Before: `A small Flask app that draws custom text on a simulated Oregon license plate and exports a PNG.`
-
-After: `A small Flask app that puts custom text on a simulated Oregon license plate and exports a PNG.`
-
-Reason: "Draws custom text" was the wrong verb. The app composites text onto a plate image.
-
-Before: `btop.ps1, a Windows console dashboard for CPU, memory, disk, network, and the processes using the most CPU.`
-
-After: `btop.ps1, a Windows console view of CPU, memory, disk, network, and top processes.`
-
-Reason: "Dashboard" plus "the processes using the most CPU" was wordy. Same program.
-
-Before: `Personal Thinkorswim studies: ATR buy zones, half-ATR support and resistance, a market-structure high/low cloud, and a supertrend variant.`
-
-After: `Personal Thinkorswim studies: ATR buy zones, half-ATR support and resistance, a market-structure high/low cloud, and a Supertrend study.`
-
-Reason: "Variant" did not say variant of what. Supertrend is the study's name.
+Facts beside About now say Intel Foundry, 30 years, the role, and the GitHub handle.
 
 ## Experience
 
-Before: `Process integration for advanced packaging, including wafer and die-to-package bumping. The technical work is fab-data analysis and the layouts behind it: Python, SQL, dashboards, gdsfactory, and KLayout. The role also includes project management, supply chain, and coaching engineering teams.`
+Before: one card, "Current role," with no years, repeating bumping plus Python, SQL, gdsfactory, and KLayout.
 
-After: `Wafer bumping and die-to-package bumping, and the data and layout work that goes with them: Python, SQL, dashboards, gdsfactory, and KLayout. The role also includes project management, supply chain, and coaching engineering teams.`
+After: three cards.
 
-Reason: The card heading is already the new title, so the paragraph does not repeat "foundry enablement" or "process integration." "The layouts behind it" was fuzzy.
+- 2025–present, Intel Foundry, the current title. Customers are described only as leading cloud and AI companies and fabless designers of custom AI and data-center silicon. The steps are the ones he named: collateral (reticle field layouts, die maps, bumping GDS), mask and frames through tape-in and tape-out, the process flow, NPI test vehicles and qualification for large ASICs with many HBM stacks, reliability, high-volume manufacturing, lot data, SPC, certificates of compliance, and 8D / CAPA.
+- 2020–2024, group leader of the Integration/Yield team. One sentence. There is no more detail than that.
+- Earlier at Intel, Portland Technology Development. About two decades of copper-pillar bumping after the transistor decade, including EMIB, Foveros, and Foveros-S.
 
-The line above the card is still `Current role`. There is no start date to put there.
+A closing line says he contributes to the packaging work behind Intel Foundry’s publicly announced advanced-packaging design wins for AI and data-center customers. It does not say he closed those deals, and it names no customer.
 
-## Writing, blog, footer
+## Further reading
 
-Before: `I am starting a public writing habit next to LinkedIn. The subjects are the ones I can talk about outside work: Python and SQL automation, GDS scripting, and AI-assisted engineering.`
+Three Intel pages, fetched and confirmed before they were linked. Link text does not name a customer.
 
-After: `I am going to write here and on LinkedIn about work I can discuss in public: Python and SQL automation, GDS scripting, and using AI on engineering tasks.`
+- [Intel Foundry packaging portfolio, including EMIB-T and Foveros-S](https://www.intel.com/content/www/us/en/foundry/packaging.html)
+- [Direct Connect, April 2025, where EMIB-T was announced](https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-foundry-gathers-customers-partners-outlines-priorities.html)
+- [EMIB, EMIB-T, and Foveros for large AI packages](https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/intels-us-advanced-packaging-enables-next-generation-ai-semiconductors.html)
 
-Reason: "Writing habit next to LinkedIn" and "AI-assisted engineering" were awkward. The sentence still matches the plan to write publicly. It does not claim the LinkedIn posts already exist.
+The note under the heading says these are Intel’s pages, not his papers.
 
-Before: `The blog is set up. The first post is still a draft, so the layout is visible and nothing is published yet.`
+## Skills
 
-After: `Nothing is published yet. The post on the blog is a draft.`
+Before: bumping, Python, SQL, dashboards, GDS, gdsfactory, KLayout, "Coding agents," "AI on engineering tasks," project management, supply chain, coaching.
 
-Reason: "The blog is set up" and "so the layout is visible" were notes to ourselves.
+After: four groups. Packages (copper-pillar first-level interconnect, EMIB, EMIB-T, Foveros, Foveros-S, large ASICs with many HBM stacks). Intake through manufacturing (collateral, tape-in and tape-out, process flows, test vehicles, NPI, qualification, reliability, high-volume manufacturing). Data and quality (lot data, SPC, SQL, certificates of compliance, 8D and CAPA). AI and layout (fab digital twin, quality and process monitoring, photomask GDS scripting, Python, gdsfactory, KLayout).
 
-Before: blog intro `Public notes on the work I can talk about: Python and SQL automation, GDS scripting, and AI-assisted engineering. Posts marked draft are layout samples, not published articles. They are left out of the RSS feed and the sitemap.`
+The sentence above the grid names the four places he uses AI. "Leading edge" was not used. Project management, supply chain, and coaching are gone.
 
-After: `Notes on work I can discuss in public: Python and SQL automation, GDS scripting, and using AI on engineering tasks. Drafts are not published articles. Subscribe with the RSS feed.`
+## Projects and meta
 
-Reason: "Layout samples" and the sitemap explanation were build notes. The feed link stays.
+Text to GDS is now explicitly his planned public project, using the same kind of photomask scripting, with no Intel data. The other four repos are unchanged in substance.
 
-Before: blog meta `Public notes by Jason Holland on fab-data automation, GDS layout scripting, and AI-assisted engineering.`
+Meta description, before: `Senior Integration Engineer at Intel. Foundry enablement for advanced packaging, fab data in Python, and GDS layout scripting.`
 
-After: `Notes by Jason Holland on fab data, GDS scripting, and using AI in engineering work.`
+After: `Senior Integration Engineer at Intel Foundry. Thirty years in process integration, from transistors to copper-pillar bumping, EMIB, and Foveros.`
 
-Reason: Same topics, less padded. RSS uses the same kind of sentence.
+The Open Graph card now says Intel Foundry, the two-line title, and "30 years · EMIB · Foveros · copper pillar."
 
-Before: draft banner `Draft. This is a layout sample, not a published article. Search engines are asked not to index it. It is left out of the RSS feed and the sitemap.`
+## Outside the fab
 
-After: `Draft. This is not a published article. It is not in the RSS feed or the sitemap.`
+New short section. Data and AI in other industries, AI-scale compute, fab build-outs, healthcare technology for patient care, IoT and electronics tinkering, and several years on a charter school board. No school name.
 
-Reason: "Search engines are asked not to index it" was machinery. The page still sends `noindex`.
+Then what he wants next: the rest of the flow (sort and test, die prep, wafer-level assembly, and packaging, not only bump), and that he is open to consulting in AI-scale manufacturing, education, and healthcare technology.
 
-Before: `© … Jason Holland. Personal site. Not an Intel publication. No trackers.`
+## Left out on purpose
 
-After: `© … Jason Holland. Personal site, not an Intel publication.`
+- The word retirement, and the months September 2024 and August 2025. The cards say 2020–2024 and 2025–present.
+- Any customer name, and the names of other wafer foundries.
+- Any pending invention, thermal idea, or patent number. Only "extensive internal IP, held as trade secrets."
+- SpaceX and any other company outside Intel, and any family member.
+- A calculated start year for the 30 years.
 
-Reason: "No trackers" is true and still how the site is built, but it read like a product disclaimer in the footer.
+## Still open
 
-Before: 404 `That page is not here.` / `The link may be old, or the page may have been a draft that was removed.`
-
-After: `That page is not on this site.` / `The address is wrong, or the page was removed.`
-
-Reason: The old second sentence guessed at a cause.
-
-## Sample post
-
-Before: `A draft sample so the blog layout is visible. Not a published article.`
-
-After: `A draft, not a published article.`
-
-Reason: The description is what shows on the blog index. "Layout sample" was for us.
-
-Before: `I am going to write in public about the work I can talk about. Getting fab data into a decision. Changing a layout quickly. Using AI as a working tool rather than a demo.`
-
-After: `I plan to write here about work I can discuss in public.`
-
-Reason: Three sentence fragments, and "rather than a demo" was a pose. The specific topics are in the list under it.
-
-Before: `How I structure a Python pull so a process question can be rerun`
-
-After: `How I structure a Python data pull so I can ask the same process question again`
-
-Reason: "Rerun" was compressed. Same idea.
-
-Before: `What gdsfactory and KLayout are good for when a layout has to change quickly`
-
-After: `How I use gdsfactory and KLayout when a layout has to change`
-
-Reason: "What they are good for" sounded like a product review. The note is about his own use.
-
-Before: `Where agentic coding helps on a real task, and where I still want a person in the loop`
-
-After: `Where coding agents help on a real task, and where I would rather do the work myself`
-
-Reason: "Person in the loop" is jargon.
-
-Before: `Small public tools, including a text-to-GDS experiment once that project exists`
-
-After: `Small public tools, including a text-to-GDS experiment once that project is public`
-
-Reason: "Exists" could mean a private repo. We only know it is not public yet.
-
-The hallway sentence is unchanged: `If it is not safe to say in a public hallway, it does not belong here.`
-
-Before: `A published note that includes a snippet will look like this. The example is generic. It is not from a work codebase.`
-
-After: `A post with code will look like this. The example is made up. It is not from work.`
-
-Reason: "Generic" and "work codebase" were stiffer than they needed to be. The code comment now says `A made-up example. No fab data.`
-
-Before: `This page is a draft so the layout can be reviewed. The first real post will replace it.`
-
-After: `I will replace this draft with the first real post.`
-
-Reason: The banner already says it is a draft. This line only needs to say what happens next.
-
-## Open questions
-
-These are facts the copy still does not have. Nothing below was filled in with a guess.
-
-1. What should one sentence about "foundry enablement" say, beyond the title and wafer / die-to-package bumping? The page does not define that phrase.
-2. When did the Intel role start, and which earlier roles, if any, should be on the page? The card still says "Current role" because there is no date.
-3. Should project management, supply chain, and coaching stay? They come from the old `index2.html` draft, not from a resume.
-4. Should "bringing new technology to market" come back? It was removed because it read as a slogan. A plain replacement needs your wording.
-5. Do you want the skill labels to say "agentic coding" and "AI-assisted workflows" again? They were rewritten as "Coding agents" and "AI on engineering tasks."
-6. Is the portrait in `src/assets/portrait.jpg` the one hiring teams should see?
-7. Should X (`x.com/jmhintc`) stay, and should Instagram come back?
-8. CoinHunter is described as "a quarter-error search" because that is the public page title. Replace that phrase if it is the wrong plain-English description.
-9. Is text-to-GDS still only a plan, and is "with AI, using gdsfactory and KLayout" the right public description?
-10. The writing section says you are going to write on LinkedIn. Say if that should wait until those posts exist.
-11. Education, city, and a resume PDF are still absent. Add them only if you want them public.
+1. Portrait. `src/assets/portrait.jpg` is still the old headshot. Confirm it or replace it.
+2. Should X (`x.com/jmhintc`) stay, and should Instagram come back?
+3. CoinHunter is still "a quarter-error search," from the public page title. Replace that if it is the wrong description.
+4. Charter school: the page does not name the school. Add the name only if you want it public.
+5. Current city or site. Portland Technology Development is named as the organization for the bumping years, not as where you live now.
+6. The 2020–2024 card is one sentence. Add scope only if you want more than "I led the Integration/Yield team."
+7. A resume PDF, if you want one linked.
+8. The writing section still says you are going to write on LinkedIn. Say if that should wait until the posts exist.
+9. Text to GDS is described as not published yet. Say if any of it is already public.
