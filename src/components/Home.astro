@@ -8,7 +8,6 @@ import {
   contact,
   experience,
   hero,
-  foundry,
   interests,
   person,
   profiles,
@@ -66,10 +65,6 @@ const base = import.meta.env.BASE_URL;
     <div class="prose-block">
       <h2>{about.heading}</h2>
       {about.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
-      <p>
-        <ExternalLink href={foundry.href}>{foundry.label}</ExternalLink>
-        {` ${foundry.text}`}
-      </p>
     </div>
     <dl class="facts">
       {
@@ -156,7 +151,7 @@ const base = import.meta.env.BASE_URL;
   <div class="wrap prose-block">
     <h2>{writing.heading}</h2>
     {writing.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
-    <p><a class="button" href={`${base}blog/`}>Open the blog</a></p>
+    <p><a class="button" href={`${base}blog/`}>Explore the Blog</a></p>
   </div>
 </section>
 
