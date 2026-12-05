@@ -1,0 +1,79 @@
+---
+const base = import.meta.env.BASE_URL;
+const path = Astro.url.pathname;
+const onHome = path === base;
+const onBlog = path.includes('/blog');
+
+const items = [
+  { id: 'about', label: 'About', href: onHome ? '#about' : `${base}#about` },
+  { id: 'skills', label: 'Skills', href: onHome ? '#skills' : `${base}#skills` },
+  { id: 'work', label: 'Work', href: onHome ? '#work' : `${base}#work` },
+  { id: 'experience', label: 'Experience', href: onHome ? '#experience' : `${base}#experience` },
+  { id: 'blog', label: 'Blog', href: `${base}blog/` },
+  { id: 'contact', label: 'Contact', href: onHome ? '#contact' : `${base}#contact` },
+];
+---
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href={base}>
+      <span class="mark" aria-hidden="true">JH</span>
+      <span class="brand-name">Jason Holland</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        {
+          items.map((item) => (
+            <li>
+              <a href={item.href} aria-current={item.id === 'blog' && onBlog ? 'page' : undefined}>
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch theme">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="12" cy="12" r="4"></circle>
+        <path d="M12 3v2.2M12 18.8V21M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M3 12h2.2M18.8 12H21M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" stroke-linecap="round"></path>
+      </svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M20 14.5A8.2 8.2 0 0 1 9.5 4 7 7 0 1 0 20 14.5z" stroke-linejoin="round"></path>
+      </svg>
+      <span data-theme-label>Theme</span>
+    </button>
+  </div>
+</header>
+
+<script is:inline>
+  (() => {
+    const button = document.querySelector('[data-theme-toggle]');
+    if (!button) return;
+    const label = button.querySelector('[data-theme-label]');
+
+    const currentTheme = () => (document.documentElement.dataset.theme === 'light' ? 'light' : 'dark');
+
+    const sync = () => {
+      const next = currentTheme() === 'dark' ? 'light' : 'dark';
+      button.setAttribute('aria-label', `Switch to ${next} theme`);
+      if (label) label.textContent = next === 'light' ? 'Light' : 'Dark';
+      const themeMeta = document.querySelector('meta[name="theme-color"]');
+      if (themeMeta) {
+        themeMeta.setAttribute('content', currentTheme() === 'dark' ? '#131512' : '#f4f1ea');
+      }
+    };
+
+    sync();
+    button.addEventListener('click', () => {
+      const next = currentTheme() === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      try {
+        localStorage.setItem('theme', next);
+      } catch {
+        /* storage can be blocked; the toggle still works for this view */
+      }
+      sync();
+    });
+  })();
+</script>

@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { person } from '../data/site';
+
+const base = import.meta.env.BASE_URL;
+---
+
+<Base title={`Page not found · ${person.name}`} description="That page is not on this site." noindex={true}>
+  <div class="wrap not-found">
+    <p class="kicker">404</p>
+    <h1>That page is not here.</h1>
+    <p>The link may be old, or the page may have been a draft that was removed.</p>
+    <p>
+      <a class="button" href={base}>Back to the homepage</a>
+    </p>
+  </div>
+</Base>

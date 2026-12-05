@@ -1,0 +1,183 @@
+---
+import { Image } from 'astro:assets';
+import portrait from '../assets/portrait.jpg';
+import Base from '../layouts/Base.astro';
+import ExternalLink from '../components/ExternalLink.astro';
+import {
+  about,
+  contact,
+  experience,
+  hero,
+  person,
+  profiles,
+  projects,
+  skillGroups,
+  writing,
+} from '../data/site';
+
+const base = import.meta.env.BASE_URL;
+const origin = Astro.site ?? new URL('https://jmh55.github.io');
+const pageUrl = new URL(base, origin).href;
+const knowsAbout = skillGroups.flatMap((group) => group.items);
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: person.name,
+  jobTitle: person.role,
+  worksFor: {
+    '@type': 'Organization',
+    name: person.employer,
+  },
+  url: pageUrl,
+  email: person.email,
+  description: person.description,
+  knowsAbout,
+  sameAs: [profiles.linkedin.href, profiles.github.href, profiles.x.href],
+};
+---
+
+<Base title={person.pageTitle} description={person.description} jsonLd={jsonLd}>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">{hero.kicker}</p>
+        <h1>{person.name}</h1>
+        <p class="role">
+          {person.role}
+          <span>{person.employer}</span>
+        </p>
+        <p class="lede">{hero.lede}</p>
+        <p class="support">{hero.support}</p>
+        <ul class="cta">
+          <li>
+            <ExternalLink class="button" href={profiles.linkedin.href} me>{profiles.linkedin.label}</ExternalLink>
+          </li>
+          <li>
+            <ExternalLink class="button ghost" href={profiles.github.href} me>{profiles.github.label}</ExternalLink>
+          </li>
+          <li>
+            <a class="button ghost" href={`mailto:${person.email}`}>Email</a>
+          </li>
+        </ul>
+      </div>
+      <figure class="portrait">
+        <Image
+          src={portrait}
+          alt="Portrait of Jason Holland"
+          width={640}
+          height={800}
+          widths={[400, 640, 800]}
+          sizes="(min-width: 880px) 320px, 80vw"
+          layout="constrained"
+          fit="cover"
+          position="attention"
+          quality="high"
+          priority
+        />
+        <figcaption>Advanced packaging, Intel</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="wrap about-grid">
+      <div class="prose-block">
+        <h2>{about.heading}</h2>
+        {about.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+      <dl class="facts">
+        {
+          about.facts.map((fact) => (
+            <div>
+              <dt>{fact.term}</dt>
+              <dd>{fact.detail}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        {
+          skillGroups.map((group) => (
+            <article class="skill-card">
+              <h3>{group.title}</h3>
+              <ul>
+                {group.items.map((item) => (
+                  <li>{item}</li>
+                ))}
+              </ul>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <div class="wrap">
+      <h2>Selected public work</h2>
+      <p class="prose-block">
+        Public repositories, plus one project that is planned and not public yet. None of these are internal Intel tools.
+      </p>
+      <ol class="work-list">
+        {
+          projects.map((project) => (
+            <li>
+              <div class="work-top">
+                <h3>{project.name}</h3>
+                <span class:list={['status', { planned: project.status === 'Planned' }]}>{project.status}</span>
+              </div>
+              <p>{project.summary}</p>
+              <p class="stack">{project.stack}</p>
+              {project.href ? (
+                <p>
+                  <ExternalLink href={project.href}>View repository</ExternalLink>
+                </p>
+              ) : (
+                <p class="meta">No public repository yet.</p>
+              )}
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <div class="wrap split">
+      <div>
+        <h2>{experience.heading}</h2>
+        <article class="experience-card">
+          <p class="meta">{experience.when}</p>
+          <h3>{experience.org}</h3>
+          <p class="role-line">{experience.role}</p>
+          <p>{experience.summary}</p>
+        </article>
+      </div>
+      <div class="prose-block">
+        <h2>{writing.heading}</h2>
+        {writing.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+        <p><a class="button" href={`${base}blog/`}>Open the blog</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="wrap">
+      <h2>{contact.heading}</h2>
+      <p class="lede">{contact.lede}</p>
+      <a class="email" href={`mailto:${person.email}`}>{person.email}</a>
+      <ul class="contact-links">
+        <li><ExternalLink href={profiles.linkedin.href} me>{profiles.linkedin.display}</ExternalLink></li>
+        <li><ExternalLink href={profiles.github.href} me>{profiles.github.display}</ExternalLink></li>
+        <li><ExternalLink href={profiles.x.href} me>{profiles.x.display}</ExternalLink></li>
+      </ul>
+    </div>
+  </section>
+</Base>
