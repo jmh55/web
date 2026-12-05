@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import portrait from '../assets/portrait.jpg';
+import ContactForm from './ContactForm.astro';
 import ExternalLink from './ExternalLink.astro';
 import {
   about,
@@ -38,9 +39,6 @@ const base = import.meta.env.BASE_URL;
         </li>
         <li>
           <ExternalLink class="button ghost" href={profiles.github.href} me>{profiles.github.label}</ExternalLink>
-        </li>
-        <li>
-          <a class="button ghost" href={`mailto:${person.email}`}>Email</a>
         </li>
       </ul>
     </div>
@@ -166,7 +164,7 @@ const base = import.meta.env.BASE_URL;
   <div class="wrap">
     <h2>{contact.heading}</h2>
     <p class="lede">{contact.lede}</p>
-    <a class="email" href={`mailto:${person.email}`}>{person.email}</a>
+    <ContactForm />
     <ul class="contact-links">
       <li><ExternalLink href={profiles.linkedin.href} me>{profiles.linkedin.display}</ExternalLink></li>
       <li><ExternalLink href={profiles.github.href} me>{profiles.github.display}</ExternalLink></li>

@@ -19,7 +19,7 @@ The live page is one centered card on a purple gradient:
 - Line under the name: "Intel Corporation"
 - Bio: "Passionate technologist developing futuristic technologies. I love building things that make a difference and solving complex problems with elegant solutions."
 - Four icon links: GitHub, LinkedIn, X (still labeled Twitter), Instagram
-- A "Get In Touch" button that opens `mailto:jason.m.holland@gmail.com`
+- A "Get In Touch" button that opened a personal email address. That address is not repeated here.
 - A portrait, `img/hs1.png`
 
 That is the entire page. There is no skills section, no projects, no experience, no writing, and no proof of the work. The GitHub profile bio is empty, `hireable` is unset, and the profile website field already points at this URL. For someone who lands here from LinkedIn or GitHub, this page is the whole story, and it does not say what Jason does.

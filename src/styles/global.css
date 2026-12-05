@@ -641,6 +641,65 @@ html[data-theme='light'] .icon-sun {
   text-decoration-thickness: 1px;
 }
 
+.contact-form {
+  display: grid;
+  gap: 0.9rem;
+  max-width: 32rem;
+  margin: 0 0 1.25rem;
+}
+
+.contact-form label {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.contact-form label span {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin: 0;
+  padding: 0.65rem 0.7rem;
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+}
+
+.contact-form textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.contact-form button[disabled] {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.form-status,
+.form-note {
+  margin: 0;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.82rem;
+}
+
+.hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 .contact-links {
   display: flex;
   flex-wrap: wrap;
@@ -946,8 +1005,7 @@ html[data-theme='dark'] .prose .astro-code {
     color: #000;
   }
 
-  a[href^='http']::after,
-  a[href^='mailto:']::after {
+  a[href^='http']::after {
     content: ' (' attr(href) ')';
     font-size: 0.85em;
   }

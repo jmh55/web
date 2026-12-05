@@ -11,7 +11,6 @@ export const person = {
   /** Single line for titles, meta tags, and structured data. The en dash is styling. */
   role: 'Senior Integration Engineer – Foundry Enablement for Advanced Packaging',
   employer: 'Intel Foundry',
-  email: 'jason.m.holland@gmail.com',
   pageTitle:
     'Jason Holland · Senior Integration Engineer – Foundry Enablement for Advanced Packaging',
   description:
