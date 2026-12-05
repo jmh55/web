@@ -46,7 +46,7 @@ export const about = {
   heading: 'About',
   paragraphs: [
     'About the first decade was front-end transistor process development. For about the next two decades I worked in Portland Technology Development on copper-pillar first-level interconnect, the bumps that attach a die to the package.',
-    'From 2020 to 2024 I led the Integration/Yield team. I returned to Intel in 2025 to work on Intel Foundry customer enablement.',
+    'From 2020 to 2024 I led the Integration/Yield team. I returned to Intel in 2025.',
     'That work produced extensive internal IP, held as trade secrets. This is my personal site, not an Intel publication, and it does not describe that IP or any internal program.',
   ],
   facts: [
@@ -181,58 +181,6 @@ export const skillGroups = [
   },
 ];
 
-export const projectsIntro =
-  'Side projects. These are not Intel tools, and they do not use Intel data.';
-
-export type Project = {
-  name: string;
-  status: 'Public repo' | 'Planned';
-  summary: string;
-  stack: string;
-  href?: string;
-};
-
-export const projects: Project[] = [
-  {
-    name: 'Text to GDS',
-    status: 'Planned',
-    summary:
-      'A public project I have not published yet: generate a GDS layout from a text description, using the same kind of scripting I do for photomasks. Python, gdsfactory, and KLayout. No Intel data.',
-    stack: 'Python, gdsfactory, KLayout',
-  },
-  {
-    name: 'Vibe-Web',
-    status: 'Public repo',
-    summary:
-      'Three single-page apps: CoinHunter (a quarter-error search), a world clock, and a tool that turns a CSV into an ICS calendar.',
-    stack: 'HTML',
-    href: 'https://github.com/jmh55/Vibe-Web',
-  },
-  {
-    name: 'LicensePlateSim',
-    status: 'Public repo',
-    summary:
-      'A small Flask app that puts custom text on a simulated Oregon license plate and exports a PNG.',
-    stack: 'Python, Flask, Pillow',
-    href: 'https://github.com/jmh55/LicensePlateSim',
-  },
-  {
-    name: 'PowerShell',
-    status: 'Public repo',
-    summary: 'btop.ps1, a Windows console view of CPU, memory, disk, network, and top processes.',
-    stack: 'PowerShell',
-    href: 'https://github.com/jmh55/PowerShell',
-  },
-  {
-    name: 'ThinkScript',
-    status: 'Public repo',
-    summary:
-      'Personal Thinkorswim studies: ATR buy zones, half-ATR support and resistance, a market-structure high/low cloud, and a Supertrend study.',
-    stack: 'ThinkScript',
-    href: 'https://github.com/jmh55/ThinkScript',
-  },
-];
-
 export const interests = {
   heading: 'Outside the fab',
   paragraphs: [
@@ -241,10 +189,17 @@ export const interests = {
   ],
 };
 
+export const foundry = {
+  href: 'https://www.intel.com/content/www/us/en/foundry/overview.html',
+  label: 'Intel Foundry',
+  text: "is Intel's foundry business. It builds chips and advanced packages for outside customers. I help those customers bring their designs into Intel Foundry advanced packaging.",
+};
+
 export const writing = {
   heading: 'Writing',
   paragraphs: [
     'I am going to write here, and on LinkedIn, about work I can discuss in public: data pulls, GDS scripting, and using AI on engineering tasks.',
+    'I am also exploring AI-assisted GDS layout in public. That work uses no Intel data.',
     'Nothing is published yet. The post on the blog is a draft.',
   ],
 };

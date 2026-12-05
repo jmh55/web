@@ -7,11 +7,10 @@ import {
   contact,
   experience,
   hero,
+  foundry,
   interests,
   person,
   profiles,
-  projects,
-  projectsIntro,
   reading,
   skillGroups,
   skillIntro,
@@ -25,11 +24,11 @@ const base = import.meta.env.BASE_URL;
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
+      <p class="org-mark">{person.employer}</p>
       <h1>{person.name}</h1>
       <p class="role">
         <span class="role-title">{person.roleTitle}</span>
         <span class="role-focus">{person.roleFocus}</span>
-        <span class="role-org">{person.employer}</span>
       </p>
       <p class="lede">{hero.lede}</p>
       <p class="support">{hero.support}</p>
@@ -69,6 +68,10 @@ const base = import.meta.env.BASE_URL;
     <div class="prose-block">
       <h2>{about.heading}</h2>
       {about.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+      <p>
+        <ExternalLink href={foundry.href}>{foundry.label}</ExternalLink>
+        {` ${foundry.text}`}
+      </p>
     </div>
     <dl class="facts">
       {
@@ -141,34 +144,6 @@ const base = import.meta.env.BASE_URL;
         ))
       }
     </div>
-  </div>
-</section>
-
-<section id="work" class="section">
-  <div class="wrap">
-    <h2>Selected public work</h2>
-    <p class="prose-block">{projectsIntro}</p>
-    <ol class="work-list">
-      {
-        projects.map((project) => (
-          <li>
-            <div class="work-top">
-              <h3>{project.name}</h3>
-              <span class:list={['status', { planned: project.status === 'Planned' }]}>{project.status}</span>
-            </div>
-            <p>{project.summary}</p>
-            <p class="stack">{project.stack}</p>
-            {project.href ? (
-              <p>
-                <ExternalLink href={project.href}>View repository</ExternalLink>
-              </p>
-            ) : (
-              <p class="meta">No public repository yet.</p>
-            )}
-          </li>
-        ))
-      }
-    </ol>
   </div>
 </section>
 

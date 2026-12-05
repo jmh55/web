@@ -10,7 +10,6 @@ const items = [
   { id: 'about', label: 'About', href: onThisPage ? '#about' : `${root}#about` },
   { id: 'experience', label: 'Experience', href: onThisPage ? '#experience' : `${root}#experience` },
   { id: 'skills', label: 'Skills', href: onThisPage ? '#skills' : `${root}#skills` },
-  { id: 'work', label: 'Work', href: onThisPage ? '#work' : `${root}#work` },
   { id: 'interests', label: 'Interests', href: onThisPage ? '#interests' : `${root}#interests` },
   { id: 'blog', label: 'Blog', href: `${base}blog/` },
   { id: 'contact', label: 'Contact', href: onThisPage ? '#contact' : `${root}#contact` },
@@ -64,8 +63,8 @@ const items = [
       const themeMeta = document.querySelector('meta[name="theme-color"]');
       const root = document.documentElement;
       if (themeMeta) {
-        const darkColor = root.dataset.themeDark || '#131512';
-        const lightColor = root.dataset.themeLight || '#f4f1ea';
+        const darkColor = root.dataset.themeDark || '#101418';
+        const lightColor = root.dataset.themeLight || '#fafafa';
         themeMeta.setAttribute('content', currentTheme() === 'dark' ? darkColor : lightColor);
       }
     };

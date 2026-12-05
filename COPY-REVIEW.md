@@ -106,6 +106,16 @@ A February 2024 Reuters story about a foundry customer is a wafer (18A) item, no
 
 Three light-first designs share this copy and do not replace the homepage. See `DESIGN.md`. Routes: `/design/a/` (journal), `/design/b/` (drawing), `/design/c/` (Swiss). They are noindex.
 
+## Combined design and Intel Foundry
+
+The homepage is no longer the earlier fallback. It uses the Swiss layout (large Instrument Sans, dates in the margin, square corners, no cards) with the drawing details: a faint grid behind the hero, copper `#8a4b22` instead of the signal red, and IBM Plex Mono for field labels. Light is the default. Dark remains the toggle. `/design/a/`, `/design/b/`, and `/design/c/` stay up for comparison and are not in the navigation. See `DESIGN.md`.
+
+The project list is gone, including Text to GDS as a project card. GitHub remains one profile link in Contact. Writing now has one extra sentence: he is exploring AI-assisted GDS layout in public, with no Intel data.
+
+Intel Foundry is a mono label above the name. About adds two sentences, linked to the Intel Foundry overview: it is Intel's foundry business, it builds chips and advanced packages for outside customers, and he helps those customers bring designs into that packaging. https://www.intel.com/content/www/us/en/foundry/overview.html
+
+Further reading links are unchanged.
+
 ## Still open
 
 1. Portrait. `src/assets/portrait.jpg` is still the old headshot. Confirm it or replace it.
