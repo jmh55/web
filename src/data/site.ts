@@ -205,7 +205,7 @@ export const writing = {
 
 export const contact = {
   heading: 'Contact',
-  lede: 'Email or LinkedIn. I read both.',
+  lede: 'Send a message, or find me on LinkedIn.',
 };
 
 export const blog = {
