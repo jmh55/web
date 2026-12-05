@@ -1,0 +1,42 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { formatDate, getPosts } from '../../lib/posts';
+import { person } from '../../data/site';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const title = post.data.draft ? `${post.data.title} (draft) · ${person.name}` : `${post.data.title} · ${person.name}`;
+---
+
+<Base title={title} description={post.data.description} noindex={post.data.draft} ogType="article">
+  <article class="wrap article">
+    <header class="page-intro">
+      <p class="kicker">{post.data.draft ? 'Draft' : 'Note'}</p>
+      <h1>{post.data.title}</h1>
+      <p class="meta">
+        <time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time>
+        <span aria-hidden="true"> · </span>
+        {person.name}
+      </p>
+    </header>
+    {
+      post.data.draft && (
+        <p class="draft-banner" role="note">
+          <strong>Draft.</strong> This is not a published article. It is not in the RSS feed or the sitemap.
+        </p>
+      )
+    }
+    <div class="prose">
+      <Content />
+    </div>
+  </article>
+</Base>

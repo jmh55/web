@@ -1,0 +1,10 @@
+---
+import '../../styles/design-a.css';
+import DesignFrame from '../../layouts/DesignFrame.astro';
+import Home from '../../components/Home.astro';
+import { person } from '../../data/site';
+---
+
+<DesignFrame design="a" title={person.pageTitle} description={person.description}>
+  <Home />
+</DesignFrame>

@@ -1,0 +1,69 @@
+---
+import Base from '../../layouts/Base.astro';
+import { formatDate, getPosts } from '../../lib/posts';
+import { blog, person } from '../../data/site';
+
+const posts = await getPosts();
+const published = posts.filter((post) => !post.data.draft);
+const drafts = posts.filter((post) => post.data.draft);
+const base = import.meta.env.BASE_URL;
+const title = `Blog · ${person.name}`;
+const description = blog.description;
+---
+
+<Base title={title} description={description}>
+  <div class="wrap page-intro">
+    <p class="kicker">Notes</p>
+    <h1>Blog</h1>
+    <p>
+      {blog.intro} <a href={`${base}rss.xml`}>RSS feed</a>.
+    </p>
+  </div>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Posts</h2>
+      {
+        published.length === 0 ? (
+          <p class="empty">No published posts yet.</p>
+        ) : (
+          <ol class="post-list">
+            {published.map((post) => (
+              <li>
+                <h3>
+                  <a href={`${base}blog/${post.id}/`}>{post.data.title}</a>
+                </h3>
+                <p class="meta">
+                  <time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time>
+                </p>
+                <p>{post.data.description}</p>
+              </li>
+            ))}
+          </ol>
+        )
+      }
+
+      {
+        drafts.length > 0 && (
+          <>
+            <h2 class="subhead">Drafts</h2>
+            <ol class="post-list">
+              {drafts.map((post) => (
+                <li>
+                  <span class="status draft-flag">Draft</span>
+                  <h3>
+                    <a href={`${base}blog/${post.id}/`}>{post.data.title}</a>
+                  </h3>
+                  <p class="meta">
+                    <time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time>
+                  </p>
+                  <p>{post.data.description}</p>
+                </li>
+              ))}
+            </ol>
+          </>
+        )
+      }
+    </div>
+  </section>
+</Base>

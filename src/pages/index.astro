@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import Home from '../components/Home.astro';
+import { person, profiles, skillGroups } from '../data/site';
+
+const base = import.meta.env.BASE_URL;
+const origin = Astro.site ?? new URL('https://jmh55.github.io');
+const pageUrl = new URL(base, origin).href;
+const knowsAbout = skillGroups.flatMap((group) => group.items);
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: person.name,
+  jobTitle: person.role,
+  worksFor: {
+    '@type': 'Organization',
+    name: person.employer,
+  },
+  url: pageUrl,
+  description: person.description,
+  knowsAbout,
+  sameAs: [profiles.linkedin.href, profiles.github.href, profiles.x.href],
+};
+---
+
+<Base title={person.pageTitle} description={person.description} jsonLd={jsonLd}>
+  <Home />
+</Base>
