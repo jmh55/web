@@ -98,7 +98,7 @@ a:hover {
   text-decoration-thickness: 2px;
 }
 
-a:visited {
+a:visited:where(:not(.button)) {
   color: var(--accent);
 }
 

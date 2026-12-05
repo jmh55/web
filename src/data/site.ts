@@ -10,7 +10,7 @@ export const person = {
   roleFocus: 'Foundry Enablement for Advanced Packaging',
   /** Single line for titles, meta tags, and structured data. The en dash is styling. */
   role: 'Senior Integration Engineer, Intel Foundry – Advanced Packaging & Foundry Enablement',
-  employer: 'Intel Foundry',
+  employer: 'Intel Corporation',
   pageTitle:
     'Jason Holland | Semiconductor Engineering, AI & Innovation',
   description:
@@ -50,7 +50,7 @@ export const about = {
     'I am particularly passionate about the intersection of engineering, artificial intelligence, and data science — leveraging emerging technologies to accelerate innovation, improve decision-making, and solve complex manufacturing challenges.',
   ],
   facts: [
-    { term: 'Employer', detail: 'Intel Foundry' },
+    { term: 'Employer', detail: 'Intel Corporation' },
     { term: 'Experience', detail: 'Nearly three decades' },
     { term: 'Role', detail: 'Senior Integration Engineer – Foundry Enablement for Advanced Packaging' },
     { term: 'Public code', detail: 'github.com/jmh55' },
