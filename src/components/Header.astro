@@ -1,23 +1,25 @@
 ---
 const base = import.meta.env.BASE_URL;
 const path = Astro.url.pathname;
-const onHome = path === base;
+const design = path.match(/\/design\/([abc])\/$/);
+const root = design ? `${base}design/${design[1]}/` : base;
+const onThisPage = path === root;
 const onBlog = path.includes('/blog');
 
 const items = [
-  { id: 'about', label: 'About', href: onHome ? '#about' : `${base}#about` },
-  { id: 'experience', label: 'Experience', href: onHome ? '#experience' : `${base}#experience` },
-  { id: 'skills', label: 'Skills', href: onHome ? '#skills' : `${base}#skills` },
-  { id: 'work', label: 'Work', href: onHome ? '#work' : `${base}#work` },
-  { id: 'interests', label: 'Interests', href: onHome ? '#interests' : `${base}#interests` },
+  { id: 'about', label: 'About', href: onThisPage ? '#about' : `${root}#about` },
+  { id: 'experience', label: 'Experience', href: onThisPage ? '#experience' : `${root}#experience` },
+  { id: 'skills', label: 'Skills', href: onThisPage ? '#skills' : `${root}#skills` },
+  { id: 'work', label: 'Work', href: onThisPage ? '#work' : `${root}#work` },
+  { id: 'interests', label: 'Interests', href: onThisPage ? '#interests' : `${root}#interests` },
   { id: 'blog', label: 'Blog', href: `${base}blog/` },
-  { id: 'contact', label: 'Contact', href: onHome ? '#contact' : `${base}#contact` },
+  { id: 'contact', label: 'Contact', href: onThisPage ? '#contact' : `${root}#contact` },
 ];
 ---
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href={base}>
+    <a class="brand" href={root}>
       <span class="mark" aria-hidden="true">JH</span>
       <span class="brand-name">Jason Holland</span>
     </a>
@@ -60,8 +62,11 @@ const items = [
       button.setAttribute('aria-label', `Switch to ${next} theme`);
       if (label) label.textContent = next === 'light' ? 'Light' : 'Dark';
       const themeMeta = document.querySelector('meta[name="theme-color"]');
+      const root = document.documentElement;
       if (themeMeta) {
-        themeMeta.setAttribute('content', currentTheme() === 'dark' ? '#131512' : '#f4f1ea');
+        const darkColor = root.dataset.themeDark || '#131512';
+        const lightColor = root.dataset.themeLight || '#f4f1ea';
+        themeMeta.setAttribute('content', currentTheme() === 'dark' ? darkColor : lightColor);
       }
     };
 

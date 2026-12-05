@@ -1,0 +1,201 @@
+---
+import { Image } from 'astro:assets';
+import portrait from '../assets/portrait.jpg';
+import ExternalLink from './ExternalLink.astro';
+import {
+  about,
+  contact,
+  experience,
+  hero,
+  interests,
+  person,
+  profiles,
+  projects,
+  projectsIntro,
+  reading,
+  skillGroups,
+  skillIntro,
+  wins,
+  writing,
+} from '../data/site';
+
+const base = import.meta.env.BASE_URL;
+---
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>{person.name}</h1>
+      <p class="role">
+        <span class="role-title">{person.roleTitle}</span>
+        <span class="role-focus">{person.roleFocus}</span>
+        <span class="role-org">{person.employer}</span>
+      </p>
+      <p class="lede">{hero.lede}</p>
+      <p class="support">{hero.support}</p>
+      <ul class="cta">
+        <li>
+          <ExternalLink class="button" href={profiles.linkedin.href} me>{profiles.linkedin.label}</ExternalLink>
+        </li>
+        <li>
+          <ExternalLink class="button ghost" href={profiles.github.href} me>{profiles.github.label}</ExternalLink>
+        </li>
+        <li>
+          <a class="button ghost" href={`mailto:${person.email}`}>Email</a>
+        </li>
+      </ul>
+    </div>
+    <figure class="portrait">
+      <Image
+        src={portrait}
+        alt="Portrait of Jason Holland"
+        width={640}
+        height={800}
+        widths={[400, 640, 800]}
+        sizes="(min-width: 880px) 320px, 80vw"
+        layout="constrained"
+        fit="cover"
+        position="attention"
+        quality="high"
+        priority
+      />
+      <figcaption>{person.employer}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="wrap about-grid">
+    <div class="prose-block">
+      <h2>{about.heading}</h2>
+      {about.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+    <dl class="facts">
+      {
+        about.facts.map((fact) => (
+          <div>
+            <dt>{fact.term}</dt>
+            <dd>{fact.detail}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </div>
+</section>
+
+<section id="experience" class="section">
+  <div class="wrap">
+    <h2>{experience.heading}</h2>
+    <div class="experience-list">
+      {
+        experience.roles.map((role) => (
+          <article class="experience-card">
+            <p class="meta">{role.when}</p>
+            <h3>{role.org}</h3>
+            <p class="role-line">
+              <span class="role-title">{role.title}</span>
+              {role.focus && <span class="role-focus">{role.focus}</span>}
+            </p>
+            <p>{role.summary}</p>
+            {role.points && (
+              <ul>
+                {role.points.map((point) => (
+                  <li>{point}</li>
+                ))}
+              </ul>
+            )}
+          </article>
+        ))
+      }
+    </div>
+    <p class="prose-block follow">{wins}</p>
+    <h3 class="subhead">{reading.heading}</h3>
+    <p class="prose-block">{reading.note}</p>
+    <ol class="reading-list">
+      {
+        reading.links.map((link) => (
+          <li>
+            <ExternalLink href={link.href}>{link.label}</ExternalLink>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="prose-block">{skillIntro}</p>
+    <div class="skill-grid">
+      {
+        skillGroups.map((group) => (
+          <article class="skill-card">
+            <h3>{group.title}</h3>
+            <ul>
+              {group.items.map((item) => (
+                <li>{item}</li>
+              ))}
+            </ul>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section id="work" class="section">
+  <div class="wrap">
+    <h2>Selected public work</h2>
+    <p class="prose-block">{projectsIntro}</p>
+    <ol class="work-list">
+      {
+        projects.map((project) => (
+          <li>
+            <div class="work-top">
+              <h3>{project.name}</h3>
+              <span class:list={['status', { planned: project.status === 'Planned' }]}>{project.status}</span>
+            </div>
+            <p>{project.summary}</p>
+            <p class="stack">{project.stack}</p>
+            {project.href ? (
+              <p>
+                <ExternalLink href={project.href}>View repository</ExternalLink>
+              </p>
+            ) : (
+              <p class="meta">No public repository yet.</p>
+            )}
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>
+
+<section id="interests" class="section">
+  <div class="wrap prose-block">
+    <h2>{interests.heading}</h2>
+    {interests.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+  </div>
+</section>
+
+<section id="writing" class="section">
+  <div class="wrap prose-block">
+    <h2>{writing.heading}</h2>
+    {writing.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+    <p><a class="button" href={`${base}blog/`}>Open the blog</a></p>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="wrap">
+    <h2>{contact.heading}</h2>
+    <p class="lede">{contact.lede}</p>
+    <a class="email" href={`mailto:${person.email}`}>{person.email}</a>
+    <ul class="contact-links">
+      <li><ExternalLink href={profiles.linkedin.href} me>{profiles.linkedin.display}</ExternalLink></li>
+      <li><ExternalLink href={profiles.github.href} me>{profiles.github.display}</ExternalLink></li>
+      <li><ExternalLink href={profiles.x.href} me>{profiles.x.display}</ExternalLink></li>
+    </ul>
+  </div>
+</section>

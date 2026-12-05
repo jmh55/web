@@ -38,7 +38,8 @@ export default defineConfig({
   compressHTML: true,
   integrations: [
     sitemap({
-      filter: (page) => !drafts.some((slug) => page.includes(`/blog/${slug}`)),
+      filter: (page) =>
+        !page.includes('/design/') && !drafts.some((slug) => page.includes(`/blog/${slug}`)),
     }),
   ],
   markdown: {

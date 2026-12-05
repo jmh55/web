@@ -82,6 +82,30 @@ Then what he wants next: the rest of the flow (sort and test, die prep, wafer-le
 - SpaceX and any other company outside Intel, and any family member.
 - A calculated start year for the 30 years.
 
+## 2020–2024, wins, and three designs
+
+Before: `Group leader, Integration/Yield` / `I led the Integration/Yield team.`
+
+After: `Group Leader, Integration/Yield` / `Led the team (people manager)` / `Managed engineers. Owned integration and yield for advanced packaging programs, and handled excursion response.`
+
+Reason: Jason asked for people-manager experience in the past tense, with that scope and no headcount.
+
+Before: `I contribute to the packaging work behind Intel Foundry’s publicly announced advanced-packaging design wins for AI and data-center customers.`
+
+After: `Intel Foundry’s publicly reported advanced-packaging wins (see coverage).`
+
+Reason: He does not claim a personal deal. The sentence points at the links.
+
+Coverage added after the pages were opened:
+
+- Intel newsroom, 18 November 2026, an announced EMIB packaging agreement for cloud infrastructure. https://www.intel.com/content/www/us/en/newsroom/news/corporate/microsoft-azure-infrastructure-collaboration.html
+- Data Center Dynamics, 20 November 2026, coverage of that agreement. https://www.datacenterdynamics.com/en/news/microsoft-becomes-first-company-to-use-intels-emib-packaging-technology-for-azure-hardware/
+- Tom’s Hardware, 9 April 2026, EMIB-T moving toward production. This one is reporting on production plans and interest, not a closed deal, so the label does not call it a win. https://www.tomshardware.com/tech-industry/semiconductors/intels-emib-t-heads-for-fab-rollout-this-year
+
+A February 2024 Reuters story about a foundry customer is a wafer (18A) item, not an EMIB packaging win, so it is not linked. Link text does not name any customer. The articles themselves do.
+
+Three light-first designs share this copy and do not replace the homepage. See `DESIGN.md`. Routes: `/design/a/` (journal), `/design/b/` (drawing), `/design/c/` (Swiss). They are noindex.
+
 ## Still open
 
 1. Portrait. `src/assets/portrait.jpg` is still the old headshot. Confirm it or replace it.

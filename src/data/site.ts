@@ -88,8 +88,10 @@ export const experience = {
     {
       when: '2020–2024',
       org: 'Intel',
-      title: 'Group leader, Integration/Yield',
-      summary: 'I led the Integration/Yield team.',
+      title: 'Group Leader, Integration/Yield',
+      focus: 'Led the team (people manager)',
+      summary:
+        'Managed engineers. Owned integration and yield for advanced packaging programs, and handled excursion response.',
     },
     {
       when: 'Earlier at Intel',
@@ -102,12 +104,24 @@ export const experience = {
 };
 
 export const wins =
-  'I contribute to the packaging work behind Intel Foundry’s publicly announced advanced-packaging design wins for AI and data-center customers.';
+  'Intel Foundry’s publicly reported advanced-packaging wins (see coverage).';
 
 export const reading = {
   heading: 'Further reading',
-  note: 'Intel’s own pages on these packages. They are not my papers.',
+  note: 'Public reporting on those wins, then Intel’s pages on the packages. Not my papers, and not a claim that I closed a deal.',
   links: [
+    {
+      href: 'https://www.intel.com/content/www/us/en/newsroom/news/corporate/microsoft-azure-infrastructure-collaboration.html',
+      label: 'Intel newsroom, 18 November 2026: an announced EMIB packaging agreement for cloud infrastructure',
+    },
+    {
+      href: 'https://www.datacenterdynamics.com/en/news/microsoft-becomes-first-company-to-use-intels-emib-packaging-technology-for-azure-hardware/',
+      label: 'Data Center Dynamics, 20 November 2026: coverage of that EMIB packaging agreement',
+    },
+    {
+      href: 'https://www.tomshardware.com/tech-industry/semiconductors/intels-emib-t-heads-for-fab-rollout-this-year',
+      label: 'Tom’s Hardware, 9 April 2026: EMIB-T moving toward production',
+    },
     {
       href: 'https://www.intel.com/content/www/us/en/foundry/packaging.html',
       label: 'Intel Foundry packaging portfolio, including EMIB-T and Foveros-S',

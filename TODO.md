@@ -9,7 +9,7 @@ The interview answers are now the page copy. See `COPY-REVIEW.md` for what chang
 3. **CoinHunter.** The line still says "a quarter-error search," from the public page title. Replace it in `projects` if that is the wrong description.
 4. **Charter school.** The page says several years on a board and does not name the school. Add the name only if you want it public.
 5. **City.** Portland Technology Development is named as the organization for the bumping years, not as where you live now.
-6. **2020–2024.** The card is one sentence: you led the Integration/Yield team. Add scope only if you want more.
+6. **2020–2024.** Now framed as people-manager experience: led the team, managed engineers, owned integration and yield for advanced packaging programs, handled excursion response. No headcount. Add more only if that scope is wrong.
 7. **Resume PDF.** None is in the repo. Add a public file under `public/` and a link if you want one. Do not include a home address or Intel-confidential detail.
 8. **LinkedIn writing.** The writing section says you are going to write on LinkedIn. Say if that should wait until the posts exist.
 9. **Text to GDS.** Marked planned, with no public repo. When the repo exists, set `href` and change `status` to `Public repo`.
