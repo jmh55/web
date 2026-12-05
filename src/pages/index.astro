@@ -11,6 +11,7 @@ import {
   person,
   profiles,
   projects,
+  projectsIntro,
   skillGroups,
   writing,
 } from '../data/site';
@@ -41,11 +42,11 @@ const jsonLd = {
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="kicker">{hero.kicker}</p>
         <h1>{person.name}</h1>
         <p class="role">
-          {person.role}
-          <span>{person.employer}</span>
+          <span class="role-title">{person.roleTitle}</span>
+          <span class="role-focus">{person.roleFocus}</span>
+          <span class="role-org">{person.employer}</span>
         </p>
         <p class="lede">{hero.lede}</p>
         <p class="support">{hero.support}</p>
@@ -75,7 +76,7 @@ const jsonLd = {
           quality="high"
           priority
         />
-        <figcaption>Advanced packaging, Intel</figcaption>
+        <figcaption>{person.employer}</figcaption>
       </figure>
     </div>
   </section>
@@ -123,7 +124,7 @@ const jsonLd = {
     <div class="wrap">
       <h2>Selected public work</h2>
       <p class="prose-block">
-        Public repositories, plus one project that is planned and not public yet. None of these are internal Intel tools.
+        {projectsIntro}
       </p>
       <ol class="work-list">
         {
@@ -156,7 +157,10 @@ const jsonLd = {
         <article class="experience-card">
           <p class="meta">{experience.when}</p>
           <h3>{experience.org}</h3>
-          <p class="role-line">{experience.role}</p>
+          <p class="role-line">
+            <span class="role-title">{person.roleTitle}</span>
+            <span class="role-focus">{person.roleFocus}</span>
+          </p>
           <p>{experience.summary}</p>
         </article>
       </div>

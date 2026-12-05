@@ -41,7 +41,7 @@ assert(blog.includes('/blog/what-this-blog-is-for/'), 'Blog index should link th
 
 const draft = read('blog/what-this-blog-is-for/index.html');
 assert(/noindex/i.test(draft), 'Draft post must be noindex');
-assert(draft.includes('layout sample'), 'Draft banner is missing');
+assert(draft.includes('not a published article'), 'Draft banner is missing');
 assert((draft.match(/<h1[\s>]/g) || []).length === 1, 'Draft post should have one h1');
 
 const rss = read('rss.xml');

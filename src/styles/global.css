@@ -316,9 +316,27 @@ html[data-theme='light'] .icon-sun {
   font-weight: 620;
 }
 
-.role span {
+.role-title,
+.role-focus,
+.role-org {
   display: block;
-  margin-top: 0.15rem;
+}
+
+.role-title {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.role-focus {
+  margin-top: 0.2rem;
+  color: var(--ink);
+  font-weight: 520;
+  max-width: 36em;
+  text-wrap: balance;
+}
+
+.role-org {
+  margin-top: 0.35rem;
   color: var(--muted);
   font-weight: 450;
 }
@@ -559,7 +577,9 @@ html[data-theme='light'] .icon-sun {
 
 .experience-card .role-line {
   margin: 0 0 0.8rem;
-  font-weight: 650;
+  font-size: 1.05rem;
+  font-weight: 620;
+  line-height: 1.25;
 }
 
 .email {

@@ -1,15 +1,14 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { formatDate, getPosts } from '../../lib/posts';
-import { person } from '../../data/site';
+import { blog, person } from '../../data/site';
 
 const posts = await getPosts();
 const published = posts.filter((post) => !post.data.draft);
 const drafts = posts.filter((post) => post.data.draft);
 const base = import.meta.env.BASE_URL;
 const title = `Blog · ${person.name}`;
-const description =
-  'Public notes by Jason Holland on fab-data automation, GDS layout scripting, and AI-assisted engineering.';
+const description = blog.description;
 ---
 
 <Base title={title} description={description}>
@@ -17,9 +16,7 @@ const description =
     <p class="kicker">Notes</p>
     <h1>Blog</h1>
     <p>
-      Public notes on the work I can talk about: Python and SQL automation, GDS scripting, and AI-assisted engineering.
-      Posts marked draft are layout samples, not published articles. They are left out of the
-      <a href={`${base}rss.xml`}>RSS feed</a> and the sitemap.
+      {blog.intro} <a href={`${base}rss.xml`}>RSS feed</a>.
     </p>
   </div>
 

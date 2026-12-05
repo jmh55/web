@@ -1,6 +1,6 @@
 import rss from '@astrojs/rss';
 import type { APIContext } from 'astro';
-import { person } from '../data/site';
+import { feedDescription, person } from '../data/site';
 import { getPosts } from '../lib/posts';
 
 export async function GET(context: APIContext) {
@@ -10,8 +10,7 @@ export async function GET(context: APIContext) {
 
   return rss({
     title: person.name,
-    description:
-      'Public notes on process integration, fab-data automation, layout scripting, and AI-assisted engineering.',
+    description: feedDescription,
     site,
     trailingSlash: true,
     customData: '<language>en-us</language>',
