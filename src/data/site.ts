@@ -86,7 +86,7 @@ export const experience = {
     },
     {
       when: '2020–2024',
-      org: 'Intel',
+      org: 'Fab Sort Operations - Aloha Factory Operations (AFO), Intel Corporation',
       title: 'Process Integration & Yield Engineering Manager',
       focus: 'Engineering Leadership | Advanced Packaging',
       summary: 'Led a multidisciplinary engineering team responsible for process integration, yield improvement, and manufacturing performance across advanced packaging programs.',
