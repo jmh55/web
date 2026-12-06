@@ -71,7 +71,7 @@ export const experience = {
   roles: [
     {
       when: '2025–Present',
-      org: 'Intel Foundry',
+      org: 'Intel Corporation — Intel Foundry',
       title: 'Senior Integration Engineer',
       focus: 'Foundry Enablement for Advanced Packaging',
       summary: "Enable next-generation semiconductor products for leading technology companies and fabless semiconductor designers, supporting advanced packaging solutions for artificial intelligence, high-performance computing, and data-center applications. My work focuses on bridging customer silicon designs with Intel Foundry's advanced packaging manufacturing capabilities, including EMIB/EMIB-T, Foveros, HBI and other advanced packaging technologies.",
@@ -86,10 +86,10 @@ export const experience = {
     },
     {
       when: '2020–2024',
-      org: 'Fab Sort Operations - Aloha Factory Operations (AFO), Intel Corporation',
+      org: 'Intel Corporation — Aloha Factory Operations',
       title: 'Process Integration & Yield Engineering Manager',
-      focus: 'Engineering Leadership | Advanced Packaging',
-      summary: 'Led a multidisciplinary engineering team responsible for process integration, yield improvement, and manufacturing performance across advanced packaging programs.',
+      focus: 'Fab Sort Operations · Oregon & Ireland',
+      summary: "Led a multidisciplinary engineering team responsible for process integration, yield improvement, and manufacturing performance across advanced packaging programs within Intel's Fab Sort Operations organization, spanning Oregon and Ireland.",
       points: [
         'Managed engineering talent, technical priorities, and resource allocation.',
         'Led cross-functional initiatives to improve process capability, product yield, and manufacturing quality.',
@@ -99,7 +99,7 @@ export const experience = {
     },
     {
       when: 'Earlier at Intel',
-      org: 'Portland Technology Development',
+      org: 'Intel Corporation — Portland Technology Development',
       title: 'Process Integration & Technology Development Engineer',
       focus: 'Semiconductor Research & Development',
       summary: "Built an extensive technical foundation spanning front-end transistor process development and advanced semiconductor packaging. Progressed into copper-pillar interconnect technology development, contributing to Intel's heterogeneous integration capabilities, including EMIB/EMIB-T, Foveros, HBI and other advanced packaging technologies.",
