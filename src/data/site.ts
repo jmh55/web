@@ -1,20 +1,18 @@
 /**
- * Public copy. Facts are from Jason's review of this site.
- * No customer names, no external foundry names, no patent detail.
- * Open items: ../../TODO.md and ../../COPY-REVIEW.md
+ * Public copy for the personal site.
  */
 
 export const person = {
   name: 'Jason Holland',
-  roleTitle: 'Senior Integration Engineer',
+  roleTitle: 'Senior Integration Engineer, Intel Foundry',
   roleFocus: 'Foundry Enablement for Advanced Packaging',
   /** Single line for titles, meta tags, and structured data. The en dash is styling. */
-  role: 'Senior Integration Engineer – Foundry Enablement for Advanced Packaging',
-  employer: 'Intel Foundry',
+  role: 'Senior Integration Engineer, Intel Foundry – Advanced Packaging & Foundry Enablement',
+  employer: 'Intel Corporation',
   pageTitle:
-    'Jason Holland · Senior Integration Engineer – Foundry Enablement for Advanced Packaging',
+    'Jason Holland | Semiconductor Engineering, AI & Innovation',
   description:
-    'Senior Integration Engineer at Intel Foundry. Thirty years in process integration, from transistors to copper-pillar bumping, EMIB, and Foveros.',
+    'Senior Integration Engineer at Intel Foundry with nearly three decades of experience in advanced packaging, engineering leadership, AI and digital innovation.',
 };
 
 export const profiles = {
@@ -30,27 +28,28 @@ export const profiles = {
   },
   x: {
     label: 'X',
-    href: 'https://x.com/jmhintc',
-    display: 'x.com/jmhintc',
+    href: 'https://x.com/samEagle_76',
+    display: '@samEagle_76',
   },
 } as const;
 
 export const hero = {
-  lede: 'Thirty years at Intel in process integration, from front-end transistors to copper-pillar bumping for advanced packaging.',
+  lede: 'Semiconductor engineering professional with nearly three decades of experience in technology development, process integration, advanced packaging, and engineering leadership.',
   support:
-    'I helped develop EMIB, Foveros, and Foveros-S, and I now work on EMIB-T. I returned in 2025 to help customers bring designs into Intel Foundry packaging.',
+    'My career spans transistor development and contributions to EMIB/EMIB-T, Foveros, HBI and other advanced packaging technologies. Today, I help enable next-generation semiconductor products at Intel Foundry while exploring how artificial intelligence, data analytics, and automation can transform engineering and manufacturing.',
 };
 
 export const about = {
   heading: 'About',
   paragraphs: [
-    'About the first decade was front-end transistor process development. For about the next two decades I worked in Portland Technology Development on copper-pillar first-level interconnect, the bumps that attach a die to the package.',
-    'From 2020 to 2024 I led the Integration/Yield team. I returned to Intel in 2025.',
-    'That work produced extensive internal IP, held as trade secrets. This is my personal site, not an Intel publication, and it does not describe that IP or any internal program.',
+    'My career at Intel began in transistor process development before transitioning into advanced semiconductor packaging. Over the past two decades, I have contributed to the development of copper-pillar interconnect and advanced packaging technologies that enable increasingly complex semiconductor products.',
+    'From 2020 to 2024, I served as an engineering manager, leading a team responsible for process integration, yield improvement, and manufacturing performance.',
+    'In 2025, I returned to Intel to focus on foundry enablement, helping customers translate innovative silicon designs into manufacturable advanced packaging solutions.',
+    'I am particularly passionate about the intersection of engineering, artificial intelligence, and data science — leveraging emerging technologies to accelerate innovation, improve decision-making, and solve complex manufacturing challenges.',
   ],
   facts: [
-    { term: 'Employer', detail: 'Intel Foundry' },
-    { term: 'At Intel', detail: '30 years' },
+    { term: 'Employer', detail: 'Intel Corporation' },
+    { term: 'Experience', detail: 'Nearly three decades' },
     { term: 'Role', detail: 'Senior Integration Engineer – Foundry Enablement for Advanced Packaging' },
     { term: 'Public code', detail: 'github.com/jmh55' },
   ],
@@ -69,122 +68,160 @@ export const experience = {
   heading: 'Experience',
   roles: [
     {
-      when: '2025–present',
-      org: 'Intel Foundry',
+      when: '2025–Present',
+      org: 'Intel Corporation — Intel Foundry',
       title: 'Senior Integration Engineer',
       focus: 'Foundry Enablement for Advanced Packaging',
-      summary:
-        'I work with two principal engineers on new packaging projects for leading cloud and AI companies, and for fabless designers building custom AI and data-center silicon. Most of the packages are EMIB or EMIB-T. Some are Foveros. The work starts once a customer has chosen Intel packaging.',
+      summary: "Enable next-generation semiconductor products for leading technology companies and fabless semiconductor designers, supporting advanced packaging solutions for artificial intelligence, high-performance computing, and data-center applications. My work focuses on bridging customer silicon designs with Intel Foundry's advanced packaging manufacturing capabilities, including EMIB/EMIB-T, Foveros, HBI and other advanced packaging technologies.",
       points: [
-        'The wafers often come from another foundry. I collect the design collateral: reticle field layouts, die maps, and the design GDS for bumping.',
-        'I work with the mask and frames team through tape-in and tape-out, until the masks are on site.',
-        'I build the process flow.',
-        'With NPI, I run test vehicles and qualification for large ASICs with many HBM stacks, to show the design can be built. Reliability data is next, then high-volume manufacturing.',
-        'I review lot data, SPC trends, and certificates of compliance, and I work on process improvements.',
-        'When a lot goes wrong, the team does 8D and CAPA root-cause work.',
+        'Customer enablement: Translate customer design specifications and packaging requirements into manufacturing solutions.',
+        'Design integration: Coordinate customer design intake, review GDSII layouts from diverse semiconductor foundry ecosystems, translate design conventions into Intel-compatible manufacturing layouts, and support photomask development and tape-out.',
+        'Technology development: Develop and optimize process flows for advanced packaging and copper-pillar interconnect architectures.',
+        'Product qualification: Partner with New Product Introduction (NPI) and cross-functional engineering teams to enable test vehicles, product qualification, reliability, and manufacturing readiness.',
+        'Manufacturing excellence: Leverage statistical process control, data analytics, structured problem-solving, and continuous improvement methodologies to support manufacturing performance.',
+        'Digital innovation: Apply AI, engineering automation, and data science to improve development efficiency and technical decision-making.',
       ],
     },
     {
       when: '2020–2024',
-      org: 'Intel',
-      title: 'Group Leader, Integration/Yield',
-      focus: 'Led the team (people manager)',
-      summary:
-        'Managed engineers. Owned integration and yield for advanced packaging programs, and handled excursion response.',
+      org: 'Intel Corporation — Aloha Factory Operations',
+      title: 'Process Integration & Yield Engineering Manager',
+      focus: 'Fab Sort Operations · Oregon & Ireland',
+      summary: "Led a multidisciplinary engineering team responsible for process integration, yield improvement, and manufacturing performance across advanced packaging programs within Intel's Fab Sort Operations organization, spanning Oregon and Ireland.",
+      points: [
+        'Managed engineering talent, technical priorities, and resource allocation.',
+        'Led cross-functional initiatives to improve process capability, product yield, and manufacturing quality.',
+        'Directed technical problem-solving, root-cause investigations, and manufacturing excursion response.',
+        'Fostered engineering development, collaboration, technical innovation, and a culture of continuous improvement.',
+      ],
     },
     {
       when: 'Earlier at Intel',
-      org: 'Portland Technology Development',
-      title: 'Bumping process development',
-      summary:
-        'About two decades on copper-pillar bumping for advanced packaging, after the first decade on transistors. In that work I helped develop EMIB, Foveros, and Foveros-S, the 2.5D version.',
+      org: 'Intel Corporation — Portland Technology Development',
+      title: 'Process Integration & Technology Development Engineer',
+      focus: 'Semiconductor Research & Development',
+      summary: "Built an extensive technical foundation spanning front-end transistor process development and advanced semiconductor packaging. Progressed into copper-pillar interconnect technology development, contributing to Intel's heterogeneous integration capabilities, including EMIB/EMIB-T, Foveros, HBI and other advanced packaging technologies.",
+      points: [
+        'Semiconductor process development and integration.',
+        'Advanced packaging architecture and interconnect development.',
+        'Design of experiments, statistical analysis, and process optimization.',
+        'Technology qualification, manufacturing readiness, and technology transfer.',
+        'Cross-functional research, engineering collaboration, and innovation.',
+      ],
     },
   ] satisfies Role[],
 };
 
 export const wins =
-  'Intel Foundry’s publicly reported advanced-packaging wins (see coverage).';
+  'Advanced semiconductor packaging is becoming increasingly critical to the evolution of artificial intelligence, high-performance computing, and data-center infrastructure.';
 
 export const reading = {
-  heading: 'Further reading',
-  note: 'Public reporting on those wins, then Intel’s pages on the packages. Not my papers, and not a claim that I closed a deal.',
+  heading: 'Industry Insights & Technology Resources',
+  note: 'The following publicly available resources provide additional context on advanced packaging technologies, industry adoption, and the evolving semiconductor foundry ecosystem.',
+  featured: {
+    href: 'https://www.intel.com/content/www/us/en/foundry/packaging.html',
+    label: "Explore Intel Foundry's Advanced Packaging Technology Portfolio",
+    description: 'Explore EMIB/EMIB-T, Foveros, hybrid bonding (HBI), and other advanced packaging technologies.',
+  },
   links: [
     {
+      href: 'https://www.reuters.com/business/autos-transportation/intel-join-musks-terafab-mega-ai-chip-project-2026-04-07/',
+      label: 'Intel Joins Terafab AI Chip Project — Reuters, April 2026',
+    },
+    {
+      href: 'https://new.spacex.com/updates',
+      label: 'Breaking Ground on Terafab in Texas — SpaceX, August 2026',
+    },
+    {
       href: 'https://www.intel.com/content/www/us/en/newsroom/news/corporate/microsoft-azure-infrastructure-collaboration.html',
-      label: 'Intel newsroom, 18 November 2026: an announced EMIB packaging agreement for cloud infrastructure',
+      label: 'EMIB Packaging for Cloud Infrastructure — Intel Newsroom, November 2026',
     },
     {
       href: 'https://www.datacenterdynamics.com/en/news/microsoft-becomes-first-company-to-use-intels-emib-packaging-technology-for-azure-hardware/',
-      label: 'Data Center Dynamics, 20 November 2026: coverage of that EMIB packaging agreement',
+      label: 'EMIB Adoption in Data-Center Infrastructure — Data Center Dynamics, November 2026',
     },
     {
       href: 'https://www.tomshardware.com/tech-industry/semiconductors/intels-emib-t-heads-for-fab-rollout-this-year',
-      label: 'Tom’s Hardware, 9 April 2026: EMIB-T moving toward production',
-    },
-    {
-      href: 'https://www.intel.com/content/www/us/en/foundry/packaging.html',
-      label: 'Intel Foundry packaging portfolio, including EMIB-T and Foveros-S',
+      label: 'EMIB-T: Advancing Toward Production — Tom’s Hardware, April 2026',
     },
     {
       href: 'https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-foundry-gathers-customers-partners-outlines-priorities.html',
-      label: 'Intel Foundry Direct Connect, April 2025, where EMIB-T was announced',
+      label: 'Intel Foundry Direct Connect: Technology and Strategy — Intel Newsroom, April 2025',
     },
     {
       href: 'https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/intels-us-advanced-packaging-enables-next-generation-ai-semiconductors.html',
-      label: 'Intel on EMIB, EMIB-T, and Foveros for large AI packages',
+      label: 'Advanced Packaging for Next-Generation AI Semiconductors — Intel Newsroom',
     },
   ],
 };
 
 export const skillIntro =
-  'On the job I use AI in four places: a fab digital twin, SQL analysis, quality and process monitoring, and GDS scripting for photomasks.';
+  'My expertise combines semiconductor technology development, engineering leadership, manufacturing excellence, and digital innovation. I leverage data science, artificial intelligence, and software development to solve complex engineering challenges and accelerate technology development.';
 
 export const skillGroups = [
   {
-    title: 'Packages',
+    title: 'Semiconductor Technology & Engineering',
     items: [
-      'Copper-pillar first-level interconnect',
-      'EMIB and EMIB-T',
-      'Foveros and Foveros-S',
-      'Large ASICs with many HBM stacks',
+      'Semiconductor process integration',
+      'Advanced packaging and heterogeneous integration',
+      'EMIB/EMIB-T, Foveros, HBI and other advanced packaging technologies',
+      'Copper-pillar interconnect technology',
+      'ASIC and HBM integration',
+      'Process and technology development',
+      'Photomask design and GDSII layout',
+      'Cross-foundry GDSII design intake and layout adaptation',
     ],
   },
   {
-    title: 'From intake to the line',
+    title: 'Engineering Leadership & Execution',
     items: [
-      'Design collateral and bumping GDS',
-      'Tape-in and tape-out',
-      'Process flows',
-      'Test vehicles, NPI, and qualification',
-      'Reliability and high-volume manufacturing',
+      'Technical and people management',
+      'Customer and foundry enablement',
+      'Cross-functional team leadership',
+      'Engineering program management',
+      'New Product Introduction (NPI)',
+      'Technology and product qualification',
+      'Manufacturing readiness',
     ],
   },
   {
-    title: 'Data and quality',
+    title: 'Data Science & Manufacturing Excellence',
     items: [
-      'Lot-level data review',
-      'SPC trends',
-      'SQL pulls and analysis',
-      'Certificates of compliance',
-      '8D and CAPA',
+      'Statistical process control (SPC)',
+      'Design of experiments (DOE)',
+      'Multivariate data analysis',
+      'Process optimization and yield improvement',
+      'Quality and risk management',
+      'Root-cause analysis, 8D and CAPA',
+      'JMP, JSL, SQL, Excel and Power BI',
     ],
   },
   {
-    title: 'AI and layout',
+    title: 'Artificial Intelligence & Digital Innovation',
     items: [
-      'Fab digital twin',
-      'Quality and process monitoring',
-      'Photomask GDS scripting',
-      'Python, gdsfactory, and KLayout',
+      'Applied generative AI and AI agents',
+      'Hands-on comparative evaluation of OpenAI ChatGPT, Anthropic Claude and xAI Grok',
+      'AI-assisted engineering workflows',
+      'Digital twins and process modeling',
+      'Engineering automation',
+      'Python and Jupyter notebooks',
+      'JavaScript, HTML and CSS',
+      'KLayout, GDSFactory and GitHub',
     ],
   },
 ];
 
 export const interests = {
-  heading: 'Outside the fab',
+  heading: 'Beyond Engineering',
   paragraphs: [
-    'I am interested in using data and AI in other industries: AI-scale compute, fab build-outs, and healthcare technology for patient care. I tinker with IoT and electronics. I served several years on a charter school board.',
-    'I want to learn the rest of the packaging flow, not only bump: sort and test, die prep, wafer-level assembly, and packaging. I am open to consulting in AI-scale manufacturing, education, and healthcare technology.',
+    "I am a lifelong learner, technology enthusiast, and advocate for innovation and entrepreneurship. I believe the combination of human ingenuity, artificial intelligence, and emerging technologies presents extraordinary opportunities to improve how we live, work, and solve problems.",
+    "My personal philosophy is grounded in three principles: American exceptionalism, entrepreneurship, and innovation. I believe America's founding ideals of individual liberty, equality under the law, personal responsibility, and freedom of enterprise provide an extraordinary foundation for human achievement and technological progress.",
+    "Inspired by Walt Disney's optimistic vision of tomorrow, I believe the future is something we create, not simply something we inherit. Through imagination, ingenuity, and the courage to pursue new ideas, we can build a better tomorrow for generations to come.",
+    "Beyond semiconductor manufacturing, my interests include applied AI, software development, connected devices (IoT), electronics, data-center infrastructure, and the application of technology to healthcare and education. I enjoy building practical software tools and exploring how emerging technologies can create meaningful value across industries.",
+    "I actively use and evaluate OpenAI’s ChatGPT, Anthropic’s Claude, and xAI’s Grok, comparing their capabilities for reasoning, software development, research, and engineering productivity. I use public information, synthetic data, and non-proprietary examples in my independent explorations.",
+    "I am particularly inspired by Elon Musk’s Terafab vision and its ambition to expand American semiconductor manufacturing. I follow the publicly announced collaboration involving Intel, Tesla, and SpaceX with great interest and am excited about its potential for future innovation.",
+    "I also believe strongly in the importance of education, community involvement, and developing the next generation of innovators. My experience serving on a charter school board reflects that commitment.",
+    "I welcome opportunities to collaborate with forward-thinking individuals and organizations that share a passion for technology, entrepreneurship, and innovation.",
   ],
 };
 
@@ -195,25 +232,25 @@ export const foundry = {
 };
 
 export const writing = {
-  heading: 'Writing',
+  heading: 'Insights & Perspectives',
   paragraphs: [
-    'I am going to write here, and on LinkedIn, about work I can discuss in public: data pulls, GDS scripting, and using AI on engineering tasks.',
-    'I am also exploring AI-assisted GDS layout in public. That work uses no Intel data.',
-    'Nothing is published yet. The post on the blog is a draft.',
+    'I explore the intersection of semiconductor technology, artificial intelligence, engineering leadership, and entrepreneurship, with a particular interest in how emerging technologies are shaping our future.',
+    'Through this website, LinkedIn, and X, I aim to share technical insights, personal perspectives, practical applications of AI, and ideas that encourage innovation and lifelong learning.',
+    'My independent technical explorations use public information, synthetic data, and non-proprietary examples.',
   ],
 };
 
 export const contact = {
-  heading: 'Contact',
-  lede: 'Send a message, or find me on LinkedIn.',
+  heading: "Let's Connect",
+  lede: 'Great ideas begin with a conversation. I welcome opportunities to connect with fellow engineers, technology enthusiasts, entrepreneurs, and innovators. Whether you are interested in exchanging ideas, discussing emerging technologies, or exploring professional collaboration, I would love to hear from you.',
 };
 
 export const blog = {
   description:
-    'Notes by Jason Holland on fab data, GDS scripting, and using AI in engineering work.',
+    'Insights and perspectives by Jason Holland on semiconductors, artificial intelligence, engineering leadership, entrepreneurship, and the technologies shaping tomorrow.',
   intro:
-    'Notes on work I can discuss in public: data pulls, GDS scripting, and using AI on engineering tasks. Drafts are not published articles. Subscribe with the',
+    'Exploring ideas, technologies, and opportunities shaping the world of tomorrow. Personal perspectives on semiconductor innovation, artificial intelligence, engineering, leadership, and entrepreneurship. Subscribe with the',
 };
 
 export const feedDescription =
-  'Notes on process integration, fab data, GDS scripting, and using AI in engineering work.';
+  'Exploring semiconductor technology, artificial intelligence, engineering, entrepreneurship, and innovation — building a better tomorrow.';

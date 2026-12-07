@@ -2,7 +2,7 @@
 
 Personal site and blog. Static [Astro](https://astro.build) build, no trackers, no paid services.
 
-The live URL today is [https://jmh55.github.io/web/](https://jmh55.github.io/web/). This repo's `main` branch is still the old single-file page until the rebuild is merged and Pages is switched to GitHub Actions. Read [DEPLOY.md](DEPLOY.md) before merging. [AUDIT.md](AUDIT.md) is the review of the old site. [TODO.md](TODO.md) is the list of facts only Jason can confirm.
+The live URL is [https://jmh55.github.io/web/](https://jmh55.github.io/web/). Read [DEPLOY.md](DEPLOY.md) before changing how the site is published.
 
 ## Develop
 

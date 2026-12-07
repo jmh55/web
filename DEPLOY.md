@@ -154,4 +154,4 @@ Set `SITE_URL` and `BASE_PATH=/` in Cloudflare Pages, then redeploy.
 - Open `/`, `/blog/`, `/blog/what-this-blog-is-for/`, `/rss.xml`, `/sitemap-index.xml`, and `/robots.txt`.
 - The draft post should show a Draft banner, should not appear in the RSS items, and should not appear in the sitemap.
 - View source and confirm there is no analytics script.
-- Replace the draft when the first real post exists. See TODO.md.
+- Replace the draft when the first real post exists.
