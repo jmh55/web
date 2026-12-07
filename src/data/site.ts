@@ -36,7 +36,7 @@ export const profiles = {
 export const hero = {
   lede: 'At Intel Foundry, I help customers turn silicon designs into manufacturable advanced packages.',
   support:
-    'Behind that are nearly three decades at Intel, spanning transistor development, EMIB/EMIB-T, Foveros, HBI and engineering leadership.',
+    'Behind that are nearly three decades at Intel in advanced packaging and engineering leadership, from flip-chip through EMIB, EMIB-T, Foveros, co-packaged optics and HBI.',
 };
 
 export const about = {
