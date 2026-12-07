@@ -34,18 +34,16 @@ export const profiles = {
 } as const;
 
 export const hero = {
-  lede: 'Semiconductor engineering professional with nearly three decades of experience in technology development, process integration, advanced packaging, and engineering leadership.',
+  lede: 'At Intel Foundry, I help customers turn silicon designs into manufacturable advanced packages.',
   support:
-    'My career spans transistor development and contributions to EMIB/EMIB-T, Foveros, HBI and other advanced packaging technologies. Today, I help enable next-generation semiconductor products at Intel Foundry while exploring how artificial intelligence, data analytics, and automation can transform engineering and manufacturing.',
+    'Behind that are nearly three decades at Intel, spanning transistor development, EMIB/EMIB-T, Foveros, HBI and engineering leadership.',
 };
 
 export const about = {
   heading: 'About',
   paragraphs: [
-    'My career at Intel began in transistor process development before transitioning into advanced semiconductor packaging. Over the past two decades, I have contributed to the development of copper-pillar interconnect and advanced packaging technologies that enable increasingly complex semiconductor products.',
-    'From 2020 to 2024, I served as an engineering manager, leading a team responsible for process integration, yield improvement, and manufacturing performance.',
-    'In 2025, I returned to Intel to focus on foundry enablement, helping customers translate innovative silicon designs into manufacturable advanced packaging solutions.',
-    'I am particularly passionate about the intersection of engineering, artificial intelligence, and data science — leveraging emerging technologies to accelerate innovation, improve decision-making, and solve complex manufacturing challenges.',
+    'I started in transistor process development, then moved into advanced packaging and copper-pillar interconnect. From 2020 to 2024 I managed a process integration and yield team, and in 2025 I returned to Intel to focus on foundry enablement.',
+    'I am especially interested in using AI and data science to make better engineering decisions and solve manufacturing problems.',
   ],
   facts: [
     { term: 'Employer', detail: 'Intel Corporation' },
@@ -100,7 +98,7 @@ export const experience = {
       org: 'Intel Corporation — Portland Technology Development',
       title: 'Process Integration & Technology Development Engineer',
       focus: 'Semiconductor Research & Development',
-      summary: "Built an extensive technical foundation spanning front-end transistor process development and advanced semiconductor packaging. Progressed into copper-pillar interconnect technology development, contributing to Intel's heterogeneous integration capabilities, including EMIB/EMIB-T, Foveros, HBI and other advanced packaging technologies.",
+      summary: "Built an extensive technical foundation spanning front-end transistor process development and advanced semiconductor packaging. Progressed into copper-pillar interconnect technology development, contributing to Intel's heterogeneous integration capabilities.",
       points: [
         'Semiconductor process development and integration.',
         'Advanced packaging architecture and interconnect development.',
@@ -121,25 +119,9 @@ export const reading = {
   featured: {
     href: 'https://www.intel.com/content/www/us/en/foundry/packaging.html',
     label: "Explore Intel Foundry's Advanced Packaging Technology Portfolio",
-    description: 'Explore EMIB/EMIB-T, Foveros, hybrid bonding (HBI), and other advanced packaging technologies.',
+    description: 'Public overview of Intel Foundry advanced packaging.',
   },
   links: [
-    {
-      href: 'https://www.reuters.com/business/autos-transportation/intel-join-musks-terafab-mega-ai-chip-project-2026-04-07/',
-      label: 'Intel Joins Terafab AI Chip Project — Reuters, April 2026',
-    },
-    {
-      href: 'https://new.spacex.com/updates',
-      label: 'Breaking Ground on Terafab in Texas — SpaceX, August 2026',
-    },
-    {
-      href: 'https://www.intel.com/content/www/us/en/newsroom/news/corporate/microsoft-azure-infrastructure-collaboration.html',
-      label: 'EMIB Packaging for Cloud Infrastructure — Intel Newsroom, November 2026',
-    },
-    {
-      href: 'https://www.datacenterdynamics.com/en/news/microsoft-becomes-first-company-to-use-intels-emib-packaging-technology-for-azure-hardware/',
-      label: 'EMIB Adoption in Data-Center Infrastructure — Data Center Dynamics, November 2026',
-    },
     {
       href: 'https://www.tomshardware.com/tech-industry/semiconductors/intels-emib-t-heads-for-fab-rollout-this-year',
       label: 'EMIB-T: Advancing Toward Production — Tom’s Hardware, April 2026',

@@ -39,7 +39,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       filter: (page) =>
-        !page.includes('/design/') && !drafts.some((slug) => page.includes(`/blog/${slug}`)),
+        !drafts.some((slug) => page.includes(`/blog/${slug}`)),
     }),
   ],
   markdown: {

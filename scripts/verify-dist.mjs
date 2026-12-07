@@ -29,7 +29,7 @@ assert(home.includes('linkedin.com/in/jasonholland503'), 'Home is missing Linked
 assert(home.includes('github.com/jmh55'), 'Home is missing GitHub');
 assert(home.includes('rss.xml'), 'Home is missing the RSS link');
 assert(!/cdnjs|googletagmanager|google-analytics|fonts\.googleapis|font-awesome/i.test(home), 'Home references a third-party tracker or CDN');
-assert(!home.includes('instagram.com'), 'Instagram was intentionally left off the hiring page');
+assert(!home.includes('instagram.com'), 'Home includes instagram.com');
 
 const prefixed = `${base}/blog/`;
 assert(home.includes(`href="${prefixed}"`) || home.includes(`href="${base}/blog/"`), `Blog link should include base "${base}"`);

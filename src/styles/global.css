@@ -207,9 +207,9 @@ a:visited:where(:not(.button)) {
 }
 
 .nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.2rem 0.95rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 0.75rem;
   align-items: center;
   margin: 0;
   padding: 0;
@@ -941,6 +941,12 @@ html[data-theme='dark'] .prose .astro-code {
 }
 
 @media (min-width: 960px) {
+  .nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 0.95rem;
+  }
+
   .header-inner {
     display: flex;
     flex-wrap: wrap;

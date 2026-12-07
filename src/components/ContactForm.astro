@@ -29,6 +29,7 @@ back.searchParams.set('sent', '1');
     <textarea name="message" rows="6" required></textarea>
   </label>
   <p class="form-status" data-form-status role="status"></p>
+  <p class="form-note">Messages are delivered through Web3Forms.</p>
   <button class="button" type="submit" disabled={!keyReady}>Send Message</button>
   {
     !keyReady && import.meta.env.DEV && (
