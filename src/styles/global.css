@@ -390,14 +390,22 @@ html[data-theme='light'] .icon-sun {
   text-decoration: none;
 }
 
+.button:visited {
+  color: var(--accent-ink);
+}
+
 .button.ghost {
   background: transparent;
   color: var(--accent);
 }
 
+.button.ghost:hover,
+.button.ghost:visited {
+  color: var(--accent);
+}
+
 .button.ghost:hover {
   background: color-mix(in srgb, var(--accent) 12%, var(--bg));
-  color: var(--accent);
 }
 
 .portrait {
