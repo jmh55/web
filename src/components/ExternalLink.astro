@@ -1,0 +1,19 @@
+---
+interface Props {
+  href: string;
+  class?: string;
+  me?: boolean;
+}
+
+const { href, class: className, me = false } = Astro.props;
+const external = /^https?:\/\//.test(href);
+const rel =
+  [external ? 'noopener' : '', external ? 'noreferrer' : '', me ? 'me' : '']
+    .filter(Boolean)
+    .join(' ') || undefined;
+---
+
+<a href={href} class={className} rel={rel} target={external ? '_blank' : undefined}>
+  <slot />
+  {external && <span class="sr-only"> (opens in a new tab)</span>}
+</a>
