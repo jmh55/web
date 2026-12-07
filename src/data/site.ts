@@ -123,12 +123,12 @@ export const reading = {
   },
   links: [
     {
-      href: 'https://www.tomshardware.com/tech-industry/semiconductors/intels-emib-t-heads-for-fab-rollout-this-year',
-      label: 'EMIB-T: Advancing Toward Production — Tom’s Hardware, April 2026',
+      href: 'https://www.intel.com/content/www/us/en/newsroom/news/corporate/microsoft-azure-infrastructure-collaboration.html',
+      label: 'Microsoft adopts Intel Foundry EMIB for Azure silicon — Intel Newsroom, November 2026',
     },
     {
-      href: 'https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-foundry-gathers-customers-partners-outlines-priorities.html',
-      label: 'Intel Foundry Direct Connect: Technology and Strategy — Intel Newsroom, April 2025',
+      href: 'https://www.tomshardware.com/tech-industry/semiconductors/intels-emib-t-heads-for-fab-rollout-this-year',
+      label: 'EMIB-T: Advancing Toward Production — Tom’s Hardware, April 2026',
     },
     {
       href: 'https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/intels-us-advanced-packaging-enables-next-generation-ai-semiconductors.html',
